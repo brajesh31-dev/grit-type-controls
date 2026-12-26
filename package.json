@@ -21,7 +21,10 @@
     "./grit-whirr-status": "./controls/grit-whirr-status.js",
     "./grit-twaang-range": "./controls/grit-twaang-range.js",
     "./grit-grrr-approve": "./controls/grit-grrr-approve.js",
-    "./grit-zip-tabs": "./controls/grit-zip-tabs.js"
+    "./grit-zip-tabs": "./controls/grit-zip-tabs.js",
+    "./grit-kachunk-stepper": "./controls/grit-kachunk-stepper.js",
+    "./grit-spark-rating": "./controls/grit-spark-rating.js",
+    "./grit-doki-like": "./controls/grit-doki-like.js"
   },
   "files": [
     "controls",
