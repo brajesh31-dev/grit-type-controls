@@ -1,4 +1,4 @@
-import {ITEMS,TARGET} from './catalog.js?v=2';
+import {ITEMS,TARGET} from './catalog.js?v=3';
 const stage=document.querySelector('#grid'),query=document.querySelector('#query'),category=document.querySelector('#category'),sound=document.querySelector('#sound'),status=document.querySelector('#status'),prev=document.querySelector('#prev'),next=document.querySelector('#next'),pageLabel=document.querySelector('#page');let page=0,epoch=0;const PER_PAGE=12,cards=new Map();
 document.querySelector('#count').textContent=ITEMS.length+' / '+TARGET;
 for(const c of new Set(ITEMS.map(i=>i.category))){let o=document.createElement('option');o.value=c;o.textContent=c;category.append(o)}
