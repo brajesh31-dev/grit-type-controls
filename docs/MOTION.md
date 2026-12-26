@@ -48,5 +48,14 @@ Move the heavy printed wedge from the starting detent to full slide and release.
 ### 12 Zip Tabs
 The printed blade marks the real selected tab. A rapid sweep and directional afterimage follow distance and reverse without replacing panel semantics. Arrow keys, Home and End implement roving selection; actual panel and form value agree.
  
+### 13 Ka-Chunk Stepper
+The numeric carriage rolls the old number out in the opposite direction to the new value. The printed press strip moves through the die at contact; increment, decrement and typed numeric changes preserve one bounded form value.
+ 
+### 14 Spark Rating
+Five real radio choices fill cumulative relief-print dies. On increasing selection they lift and stamp, with the ink clipped inside each actual star; decreasing withdraws the selected impressions, and Clear returns to zero. Radio keyboard interaction remains native.
+ 
+### 15 Doki Like
+The pressed face is a heart-shaped button. The DOKI ink face expands across the crease on Like, then folds shut and exits when reversed. The actual boolean form value is local; no remote likes or fake counts.
+ 
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
