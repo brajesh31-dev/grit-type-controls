@@ -22,6 +22,10 @@ All modules register a unique custom element. Use the standalone file directly w
 | `grit-vrrrm-dial` | `value` integer 0–100, `disabled`, `soundEnabled` | input, change |
 | `grit-murmur-mic` | `value` {mode,level}, `level`, `active`; `start()`, `stop()` | input, change |
  
+| `grit-whoosh-send` | `value` local message text array; `soundEnabled` | message, undo, change |
+| `grit-krak-delete` | `value` local deletion boolean; `item` caller text; `soundEnabled` | delete, undo, change |
+| `grit-thump-files` | `value` local metadata array; `files` actual local File objects; `soundEnabled` | files, change |
+ 
 Murmur Mic requests microphone permission only when explicitly started. It processes the local amplitude with an analyser node, never connects audio to output and never records or uploads samples; stop/disconnect closes tracks and the audio context. Manual preview is explicitly labelled and does not open a microphone. Automated tests verify preview and deterministic permission-denial behavior, not a real microphone recording.
  
 All are form-associated and support reset. Programmatic setters do not dispatch user-change events. See individual source for exact behavior.
