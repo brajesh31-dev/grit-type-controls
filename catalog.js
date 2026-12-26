@@ -11,5 +11,8 @@ export const ITEMS=[
  {slug:"grit-whirr-status",tag:"grit-whirr-status",title:"Whirr Status",category:"Status",description:"Eight caller-set states, each with its own print-rotor movement or stillness.",art:"whirr-ink.webp"},
  {slug:"grit-twaang-range",tag:"grit-twaang-range",title:"Twaang Range",category:"Ranges",description:"Two constrained native handles stretch and compress the painted elastic band.",art:"twaang-ink.webp",version:2},
  {slug:"grit-grrr-approve",tag:"grit-grrr-approve",title:"Grrr Approve",category:"Actions",description:"A heavy ink wedge follows a deliberate slide; partial release returns, full release confirms.",art:"grrr-ink.webp",version:2},
- {slug:"grit-zip-tabs",tag:"grit-zip-tabs",title:"Zip Tabs",category:"Navigation",description:"The printed direction blade races to the selected tab and reverses with actual panel state.",art:"zip-ink.webp"}
+ {slug:"grit-zip-tabs",tag:"grit-zip-tabs",title:"Zip Tabs",category:"Navigation",description:"The printed direction blade races to the selected tab and reverses with actual panel state.",art:"zip-ink.webp"},
+ {slug:"grit-kachunk-stepper",tag:"grit-kachunk-stepper",title:"Ka-Chunk Stepper",category:"Fields",description:"A bounded native quantity rolls through a letterpress carriage in the actual direction.",art:"kachunk-ink.webp"},
+ {slug:"grit-spark-rating",tag:"grit-spark-rating",title:"Spark Rating",category:"Switches",description:"Five native radio options turn real star dies into ink impressions, with reversible rating and clear.",art:"spark-ink.webp"},
+ {slug:"grit-doki-like",tag:"grit-doki-like",title:"Doki Like",category:"Switches",description:"A native pressed button stamps a heart with original kinetic DOKI lettering and folds out on unlike.",art:"doki-ink.webp"}
 ];
