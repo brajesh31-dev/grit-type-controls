@@ -12,5 +12,8 @@ All modules register a unique custom element. Use the standalone file directly w
 | `grit-swish-inbox` | `items` array {id,sender,text}; `value` archived IDs; `soundEnabled` | change, archive, restore |
 | `grit-pop-toast` | `show(message)`, `dismiss()`, `value` current message, `soundEnabled` | change, show, dismiss |
 | `grit-whirr-status` | `value` one of eight supported caller-set states | change |
+| `grit-twaang-range` | `value` [minimum,maximum] integers constrained to 0–100 and at least 5 apart; `soundEnabled` | input, change |
+| `grit-grrr-approve` | `value` approved boolean; `position` preview percentage; `soundEnabled` | approve, change |
+| `grit-zip-tabs` | `value` day/week/month; `soundEnabled` | change |
  
 All are form-associated and support reset. Programmatic setters do not dispatch user-change events. See individual source for exact behavior.
