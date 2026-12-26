@@ -18,6 +18,9 @@ No dependencies. Download individual JS modules from the gallery or use the loca
 | Ka-Chunk Stepper | `npm i @brajesh31-dev/grit-kachunk-stepper` |
 | Spark Rating | `npm i @brajesh31-dev/grit-spark-rating` |
 | Doki Like | `npm i @brajesh31-dev/grit-doki-like` |
+| Flap Dropdown | `npm i @brajesh31-dev/grit-flap-dropdown` |
+| Vrrrm Dial | `npm i @brajesh31-dev/grit-vrrrm-dial` |
+| Murmur Mic | `npm i @brajesh31-dev/grit-murmur-mic` |
 | Entire library | `npm i @brajesh31-dev/grit-type-controls` |
  
 GitHub Packages uses `@brajesh31-dev:registry=https://npm.pkg.github.com`. Authenticate using your own approved GitHub package access where needed. These commands are not claims of publication until release verification completes.
