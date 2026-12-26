@@ -18,5 +18,10 @@ All modules register a unique custom element. Use the standalone file directly w
 | `grit-kachunk-stepper` | `value` integer 0–20; `disabled`, `soundEnabled` | input, change |
 | `grit-spark-rating` | `value` integer 0–5; `soundEnabled` | change |
 | `grit-doki-like` | `value` / `checked` boolean; `disabled`, `soundEnabled` | change |
+| `grit-flap-dropdown` | `value` paper/ink/plate/proof, `open`, `soundEnabled` | change |
+| `grit-vrrrm-dial` | `value` integer 0–100, `disabled`, `soundEnabled` | input, change |
+| `grit-murmur-mic` | `value` {mode,level}, `level`, `active`; `start()`, `stop()` | input, change |
+ 
+Murmur Mic requests microphone permission only when explicitly started. It processes the local amplitude with an analyser node, never connects audio to output and never records or uploads samples; stop/disconnect closes tracks and the audio context. Manual preview is explicitly labelled and does not open a microphone. Automated tests verify preview and deterministic permission-denial behavior, not a real microphone recording.
  
 All are form-associated and support reset. Programmatic setters do not dispatch user-change events. See individual source for exact behavior.
