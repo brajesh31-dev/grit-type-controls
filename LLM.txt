@@ -1,0 +1,2 @@
+# Grit Type Controls
+Standalone original native controls. Start with docs/API.md, docs/MOTION.md and catalog.js. Each controls/*.js module includes its own styles, artwork and behavior. Use one module independently; do not depend on the gallery. Do not copy third-party artwork or code.
