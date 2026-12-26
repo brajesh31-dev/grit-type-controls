@@ -66,5 +66,14 @@ A handprinted rotor and detent arc follow a true 0–100 native value. A rotary 
 ### 18 Murmur Mic
 Six original ink portions deform to a clearly labelled manual preview level or actual user-opted-in local microphone amplitude. The microphone is off by default; starting prompts the browser, stop/disconnect cancels and releases tracks. No recording, upload, playback or invented live result. Tests cover manual value and deterministic permission denial.
  
+### 19 Whoosh Send
+An actual local text draft becomes a new message entry; the ink shoots from the send carriage while the real entry lands. Undo reverses the flight and restores the text only if the current draft is empty. No remote message or synthetic reply.
+ 
+### 20 Krak Delete
+The local specimen pauses in review before explicit confirmation. The printed slab fractures into two independent shards as the sample is marked deleted; Undo reassembles and restores it. Cancel/Escape leave the real boolean untouched.
+ 
+### 21 Thump Files
+Actual local file objects selected using a native picker or drop drive a byte-weighted ink impact. The caller can access selected File objects; form value contains only name, size, and MIME metadata. No file content is read or transmitted. Atomic max-five admission, individual Remove and Clear.
+ 
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
