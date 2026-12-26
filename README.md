@@ -2,7 +2,7 @@
 
 > Ink that moves, and means it.
 
-An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains the first eighteen of a planned 99 distinct controls.
+An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains the first twenty-one of a planned 99 distinct controls.
 
 [Live gallery](https://brajesh31-dev.github.io/grit-type-controls/) · [Installation](docs/INSTALL.md) · [Motion handbook](docs/MOTION.md) · [Accessibility](docs/ACCESSIBILITY.md) · [API](docs/API.md)
 
@@ -30,6 +30,9 @@ An independent letterpress-inspired control library. Every control does real bro
 | Flap Dropdown | Actual single selection with reversible hinge | `@brajesh31-dev/grit-flap-dropdown` |
 | Vrrrm Dial | Native volume state, real rotary drag | `@brajesh31-dev/grit-vrrrm-dial` |
 | Murmur Mic | Manual preview or opt-in local amplitude, no recording | `@brajesh31-dev/grit-murmur-mic` |
+| Whoosh Send | Actual local send and draft restoration | `@brajesh31-dev/grit-whoosh-send` |
+| Krak Delete | Local sample confirmation and Undo | `@brajesh31-dev/grit-krak-delete` |
+| Thump Files | Native local file/drop and byte-weighted print impact | `@brajesh31-dev/grit-thump-files` |
 
 ## Use without an installation
 
