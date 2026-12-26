@@ -9,6 +9,9 @@ No dependencies. Download individual JS modules from the gallery or use the loca
 | Tik Check | `npm i @brajesh31-dev/grit-tik-check` |
 | Tap Field | `npm i @brajesh31-dev/grit-tap-field` |
 | Rumble Progress | `npm i @brajesh31-dev/grit-rumble-progress` |
+| Swish Inbox | `npm i @brajesh31-dev/grit-swish-inbox` |
+| Pop Toast | `npm i @brajesh31-dev/grit-pop-toast` |
+| Whirr Status | `npm i @brajesh31-dev/grit-whirr-status` |
 | Entire library | `npm i @brajesh31-dev/grit-type-controls` |
  
 GitHub Packages uses `@brajesh31-dev:registry=https://npm.pkg.github.com`. Authenticate using your own approved GitHub package access where needed. These commands are not claims of publication until release verification completes.
