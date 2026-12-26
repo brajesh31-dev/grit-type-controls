@@ -4,7 +4,10 @@ All modules register a unique custom element. Use the standalone file directly w
 | Tag | Properties | Events |
 |---|---|---|
 | `grit-clack-switch` | `checked` / `value` boolean; `disabled` / initial `checked` attributes; `soundEnabled` | change |
-| `grit-rip-range` | `value` integer 0–100; `disabled` / initial `value` attributes | input, change |
+| `grit-rip-range` | `value` integer 0–100; `disabled` / initial `value` attributes; `soundEnabled` | input, change |
 | `grit-thud-button` | `value` press count; `disabled`, `soundEnabled` | activate (detail.count), change |
+| `grit-tik-check` | `checked`/`value` boolean, `required`, `disabled`, `soundEnabled` | change |
+| `grit-tap-field` | `value` up to 48 code units, `required`, `disabled`, `soundEnabled` | input, change, commit (detail.value) |
+| `grit-rumble-progress` | `value` integer 0–100, `disabled`, `soundEnabled` | input, change |
  
 All are form-associated and support reset. Programmatic setters do not dispatch user-change events. See individual source for exact behavior.
