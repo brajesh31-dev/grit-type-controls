@@ -30,5 +30,14 @@ Each edit releases a distinct small TAP print at the caret position; deletion tr
 ### 06 Rumble Progress
 An actual progress value raises six individually animated portions of the painted RUMBLE word. Retreat lowers the reached sections, with spring compression rather than a time-based fake progress result. A manual preview range sets the real progress and Reset returns it to zero.
  
+### 07 Swish Inbox
+Dragging a local record exposes its printed swipe path. Once the actual threshold is reached it archives the record, sweeps the ink in the direction of travel, and Undo reverses the sweep while restoring original position. Button/keyboard archive is equally supported. Sample records are explicitly local.
+ 
+### 08 Pop Toast
+The stamp pops and the caller-supplied message unfolds below it. Dismiss contracts the notice and removes it from accessibility; restore reopens the actual latest notice. Demo uses a clearly identified sample notice and does not claim to save anything externally.
+ 
+### 09 Whirr Status
+A hand-printed rotor represents eight explicitly caller-controlled demonstration states. Listening compresses the word, thinking orbits, working shears, talking pulses, attention raises, done stamps and error recoils. Idle is still; offscreen continuous movement pauses. No artificial agent work or inference is being performed.
+ 
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
