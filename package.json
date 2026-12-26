@@ -15,7 +15,10 @@
     "./grit-thud-button": "./controls/grit-thud-button.js",
     "./grit-tik-check": "./controls/grit-tik-check.js",
     "./grit-tap-field": "./controls/grit-tap-field.js",
-    "./grit-rumble-progress": "./controls/grit-rumble-progress.js"
+    "./grit-rumble-progress": "./controls/grit-rumble-progress.js",
+    "./grit-swish-inbox": "./controls/grit-swish-inbox.js",
+    "./grit-pop-toast": "./controls/grit-pop-toast.js",
+    "./grit-whirr-status": "./controls/grit-whirr-status.js"
   },
   "files": [
     "controls",
