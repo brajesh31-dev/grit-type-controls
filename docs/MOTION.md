@@ -21,5 +21,14 @@ The original word is a ribbon that is drawn out as actual native slider value in
 ### 03 Thud Button
 The original word is the press plate. Pointer/key press anticipates, release dents and rebounds with independent letterplate squash-stretch, with distinct cancellation that commits nothing. Native button sends one activation, form value and count reflect actual presses only.
  
+### 04 Tik Check
+A single painted tick is the selection mark: the first downstroke lands, the rising long arm breaks out of the square and settles. Reverse lifts and strips the impression in the opposite direction. Required checkboxes use native state and explicit form validity.
+ 
+### 05 Tap Field
+Each edit releases a distinct small TAP print at the caret position; deletion travels backward, and Enter makes a larger committed impression without silently clearing or sending the text. Native input, composition handling and actual local commit event.
+ 
+### 06 Rumble Progress
+An actual progress value raises six individually animated portions of the painted RUMBLE word. Retreat lowers the reached sections, with spring compression rather than a time-based fake progress result. A manual preview range sets the real progress and Reset returns it to zero.
+ 
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
