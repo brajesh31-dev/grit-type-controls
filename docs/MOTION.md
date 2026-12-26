@@ -39,5 +39,14 @@ The stamp pops and the caller-supplied message unfolds below it. Dismiss contrac
 ### 09 Whirr Status
 A hand-printed rotor represents eight explicitly caller-controlled demonstration states. Listening compresses the word, thinking orbits, working shears, talking pulses, attention raises, done stamps and error recoils. Idle is still; offscreen continuous movement pauses. No artificial agent work or inference is being performed.
  
+### 10 Twaang Range
+Two real endpoints constrain a five-unit gap. Ink is physically stretched between the two jaws, skews as either end moves and compresses when the interval contracts. Actual keyboard and drag values share one validated pair.
+ 
+### 11 Grrr Approve
+Move the heavy printed wedge from the starting detent to full slide and release. A simple click at the far end or a partial release does not confirm. Keyboard End then Enter is a deliberate alternative, Undo restores the start. State stays false until genuine approval.
+ 
+### 12 Zip Tabs
+The printed blade marks the real selected tab. A rapid sweep and directional afterimage follow distance and reverse without replacing panel semantics. Arrow keys, Home and End implement roving selection; actual panel and form value agree.
+ 
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
