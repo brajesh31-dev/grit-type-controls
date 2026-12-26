@@ -4,6 +4,6 @@ export const ITEMS=[
  {slug:"grit-rip-range",tag:"grit-rip-range",title:"Rip Range",category:"Ranges",description:"Drag the actual ink ribbon. The sound-effect letters extend and fold with the native value.",art:"rrrip-ink.webp",version:2},
  {slug:"grit-thud-button",tag:"grit-thud-button",title:"Thud Button",category:"Actions",description:"A letterpress head winds up on press, lands on release, and sends a single activation.",art:"thud-ink.webp",version:2},
  {slug:"grit-tik-check",tag:"grit-tik-check",title:"Tik Check",category:"Switches",description:"A painted checkmark stamps across the real checkbox, then lifts out on reversal.",art:"tik-ink.webp"},
- {slug:"grit-tap-field",tag:"grit-tap-field",title:"Tap Field",category:"Fields",description:"Each real edit leaves a short-lived ink impression at its caret; Enter commits locally.",art:"tap-ink.webp"},
+ {slug:"grit-tap-field",tag:"grit-tap-field",title:"Tap Field",category:"Fields",description:"Each real edit leaves a short-lived ink impression at its caret; Enter commits locally.",art:"tap-ink.webp",version:2},
  {slug:"grit-rumble-progress",tag:"grit-rumble-progress",title:"Rumble Progress",category:"Progress",description:"Six original print sections rise as the actual numeric progress reaches each threshold.",art:"rumble-ink.webp"}
 ];
