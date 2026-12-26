@@ -6,6 +6,9 @@ No dependencies. Download individual JS modules from the gallery or use the loca
 | Clack Switch | `npm i @brajesh31-dev/grit-clack-switch` |
 | Rip Range | `npm i @brajesh31-dev/grit-rip-range` |
 | Thud Button | `npm i @brajesh31-dev/grit-thud-button` |
+| Tik Check | `npm i @brajesh31-dev/grit-tik-check` |
+| Tap Field | `npm i @brajesh31-dev/grit-tap-field` |
+| Rumble Progress | `npm i @brajesh31-dev/grit-rumble-progress` |
 | Entire library | `npm i @brajesh31-dev/grit-type-controls` |
  
 GitHub Packages uses `@brajesh31-dev:registry=https://npm.pkg.github.com`. Authenticate using your own approved GitHub package access where needed. These commands are not claims of publication until release verification completes.
