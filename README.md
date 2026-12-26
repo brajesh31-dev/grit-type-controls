@@ -1,2 +1,47 @@
-# grit-type-controls
-99 original kinetic-lettering UI controls: illustrated ink motion, native interaction, single-file JavaScript and zero dependencies.
+# Grit Type Controls
+
+> Ink that moves, and means it.
+
+An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains the first three of a planned 99 distinct controls.
+
+[Live gallery](https://brajesh31-dev.github.io/grit-type-controls/) · [Installation](docs/INSTALL.md) · [Motion handbook](docs/MOTION.md) · [Accessibility](docs/ACCESSIBILITY.md) · [API](docs/API.md)
+
+![Original Clack letterpress artwork](assets/clack-ink.webp)
+
+## Controls
+
+| Specimen | Behavior | Single-file package |
+|---|---|---|
+| Clack Switch | Native on/off, reversible contact shuttle, real form value | `@brajesh31-dev/grit-clack-switch` |
+| Rip Range | Native 0–100 range, ink ribbon stretches and returns with direction | `@brajesh31-dev/grit-rip-range` |
+| Thud Button | Native button activation, windup and release stamp | `@brajesh31-dev/grit-thud-button` |
+
+## Use without an installation
+
+Download one control module from the live gallery.
+
+```html
+<script type="module" src="./grit-clack-switch.js"></script>
+<form><grit-clack-switch name="notifications"></grit-clack-switch></form>
+```
+
+No CDN, runtime imports, remote images, fonts or scripts. Artwork is embedded as WebP. Audio, where supported, is local synthesized contact noise and is off by default.
+
+## Development
+
+```sh
+npm run check
+npm install --ignore-scripts
+npx playwright install --with-deps --only-shell chromium
+npm test
+npm run pack:local
+npm run verify:install
+```
+
+The test suite checks the actual form value and forward/reverse interactions at 930, 390 and 320 pixels, regular and reduced motion. Archive verification performs an offline npm install and exact source comparison. Package registry release will follow final verification after the full target is implemented.
+
+## Design decisions
+
+See [motion handbook](docs/MOTION.md) for the shared design language and individual choreography. No third-party visual or audio assets are bundled. Full provenance in [NOTICE](NOTICE.md).
+
+MIT — Brajesh Kumar.
