@@ -17,5 +17,8 @@ export const ITEMS=[
  {slug:"grit-doki-like",tag:"grit-doki-like",title:"Doki Like",category:"Switches",description:"A native pressed button stamps a heart with original kinetic DOKI lettering and folds out on unlike.",art:"doki-ink.webp",version:2},
  {slug:"grit-flap-dropdown",tag:"grit-flap-dropdown",title:"Flap Dropdown",category:"Fields",description:"An animated ink hinge lifts the real listbox; selection closes it, Escape returns focus.",art:"flap-ink.webp"},
  {slug:"grit-vrrrm-dial",tag:"grit-vrrrm-dial",title:"Vrrrm Dial",category:"Ranges",description:"A rotating print knob follows native volume state, with an inked detent scale and pointer drag.",art:"vrrrm-ink.webp"},
- {slug:"grit-murmur-mic",tag:"grit-murmur-mic",title:"Murmur Mic",category:"Status",description:"The six print glyphs deform with manual preview or opt-in local microphone amplitude. No recording or upload.",art:"murmur-ink.webp"}
+ {slug:"grit-murmur-mic",tag:"grit-murmur-mic",title:"Murmur Mic",category:"Status",description:"The six print glyphs deform with manual preview or opt-in local microphone amplitude. No recording or upload.",art:"murmur-ink.webp"},
+ {slug:"grit-whoosh-send",tag:"grit-whoosh-send",title:"Whoosh Send",category:"Messages",description:"A local message flies from its genuine text draft into a local message log, with Undo send.",art:"whoosh-ink.webp"},
+ {slug:"grit-krak-delete",tag:"grit-krak-delete",title:"Krak Delete",category:"Actions",description:"Review and explicitly confirm removal of a local sample; the print fractures, and Undo restores it.",art:"krak-ink.webp"},
+ {slug:"grit-thump-files",tag:"grit-thump-files",title:"Thump Files",category:"Fields",description:"Actual local file selection or drop, with byte-weighted ink impact, metadata and Remove. No upload.",art:"thump-ink.webp"}
 ];
