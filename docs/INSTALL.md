@@ -1,0 +1,11 @@
+# Installation
+No dependencies. Download individual JS modules from the gallery or use the local archives from `npm run pack:local` after checkout. GitHub Package names reserved for eventual release:
+ 
+| Individual | Command after published |
+|---|---|
+| Clack Switch | `npm i @brajesh31-dev/grit-clack-switch` |
+| Rip Range | `npm i @brajesh31-dev/grit-rip-range` |
+| Thud Button | `npm i @brajesh31-dev/grit-thud-button` |
+| Entire library | `npm i @brajesh31-dev/grit-type-controls` |
+ 
+GitHub Packages uses `@brajesh31-dev:registry=https://npm.pkg.github.com`. Authenticate using your own approved GitHub package access where needed. These commands are not claims of publication until release verification completes.
