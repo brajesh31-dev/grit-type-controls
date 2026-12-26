@@ -27,7 +27,10 @@
     "./grit-doki-like": "./controls/grit-doki-like.js",
     "./grit-flap-dropdown": "./controls/grit-flap-dropdown.js",
     "./grit-vrrrm-dial": "./controls/grit-vrrrm-dial.js",
-    "./grit-murmur-mic": "./controls/grit-murmur-mic.js"
+    "./grit-murmur-mic": "./controls/grit-murmur-mic.js",
+    "./grit-whoosh-send": "./controls/grit-whoosh-send.js",
+    "./grit-krak-delete": "./controls/grit-krak-delete.js",
+    "./grit-thump-files": "./controls/grit-thump-files.js"
   },
   "files": [
     "controls",
