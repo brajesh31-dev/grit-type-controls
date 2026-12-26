@@ -2,7 +2,7 @@
 
 > Ink that moves, and means it.
 
-An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains the first nine of a planned 99 distinct controls.
+An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains the first twelve of a planned 99 distinct controls.
 
 [Live gallery](https://brajesh31-dev.github.io/grit-type-controls/) · [Installation](docs/INSTALL.md) · [Motion handbook](docs/MOTION.md) · [Accessibility](docs/ACCESSIBILITY.md) · [API](docs/API.md)
 
@@ -21,6 +21,9 @@ An independent letterpress-inspired control library. Every control does real bro
 | Swish Inbox | Actual local swipe/archive, exact-position Undo | `@brajesh31-dev/grit-swish-inbox` |
 | Pop Toast | Caller notice, collapse, restore | `@brajesh31-dev/grit-pop-toast` |
 | Whirr Status | Caller-set status across eight distinct states | `@brajesh31-dev/grit-whirr-status` |
+| Twaang Range | Two constrained native handles stretch ink ribbon | `@brajesh31-dev/grit-twaang-range` |
+| Grrr Approve | Deliberate full release or End then Enter; Undo | `@brajesh31-dev/grit-grrr-approve` |
+| Zip Tabs | Selected tab blade, actual panels and keyboard navigation | `@brajesh31-dev/grit-zip-tabs` |
 
 ## Use without an installation
 
