@@ -13,13 +13,13 @@ Original relief-print brush lettering, graphite-black ink and vermilion registra
  
 ## Initial controls
 ### 01 Clack Switch
-The actual letterpress block shuttles between detents; compress and skew as the block travels, contact produces a directional ray, reverse gives a brief recoil. State and form value are native checkbox. Starting from the current rendered transform avoids a jump on interruption.
+The actual letterpress block shuttles between detents; compress and skew as the block travels, contact produces a directional ray and displaced print afterimage; reverse throws the afterimage back along the track. State and form value are native checkbox. Starting from the current rendered transform avoids a jump on interruption.
  
 ### 02 Rip Range
-The original word is a ribbon that is drawn out as actual native slider value increases. It occupies precisely the filled interval, compresses and skews in the actual direction of drag, and settles on release. At zero it is absent. No simulated value.
+The original word is a ribbon that is drawn out as actual native slider value increases. It occupies precisely the filled interval, compresses and skews in the actual direction of drag, and settles on release, with opt-in friction ticks at discrete increments. At zero it is absent. No simulated value.
  
 ### 03 Thud Button
-The original word is the press plate. Pointer/key press anticipates, release dents and rebounds, with distinct cancellation that commits nothing. Native button sends one activation, form value and count reflect actual presses only.
+The original word is the press plate. Pointer/key press anticipates, release dents and rebounds with independent letterplate squash-stretch, with distinct cancellation that commits nothing. Native button sends one activation, form value and count reflect actual presses only.
  
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
