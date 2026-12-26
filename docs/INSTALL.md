@@ -21,6 +21,9 @@ No dependencies. Download individual JS modules from the gallery or use the loca
 | Flap Dropdown | `npm i @brajesh31-dev/grit-flap-dropdown` |
 | Vrrrm Dial | `npm i @brajesh31-dev/grit-vrrrm-dial` |
 | Murmur Mic | `npm i @brajesh31-dev/grit-murmur-mic` |
+| Whoosh Send | `npm i @brajesh31-dev/grit-whoosh-send` |
+| Krak Delete | `npm i @brajesh31-dev/grit-krak-delete` |
+| Thump Files | `npm i @brajesh31-dev/grit-thump-files` |
 | Entire library | `npm i @brajesh31-dev/grit-type-controls` |
  
 GitHub Packages uses `@brajesh31-dev:registry=https://npm.pkg.github.com`. Authenticate using your own approved GitHub package access where needed. These commands are not claims of publication until release verification completes.
