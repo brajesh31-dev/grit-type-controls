@@ -18,7 +18,10 @@
     "./grit-rumble-progress": "./controls/grit-rumble-progress.js",
     "./grit-swish-inbox": "./controls/grit-swish-inbox.js",
     "./grit-pop-toast": "./controls/grit-pop-toast.js",
-    "./grit-whirr-status": "./controls/grit-whirr-status.js"
+    "./grit-whirr-status": "./controls/grit-whirr-status.js",
+    "./grit-twaang-range": "./controls/grit-twaang-range.js",
+    "./grit-grrr-approve": "./controls/grit-grrr-approve.js",
+    "./grit-zip-tabs": "./controls/grit-zip-tabs.js"
   },
   "files": [
     "controls",
