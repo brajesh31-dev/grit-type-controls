@@ -1,17 +1,44 @@
 {
-  "name":"@brajesh31-dev/grit-type-controls",
-  "version":"0.1.0",
-  "private":true,
-  "type":"module",
-  "description":"Original kinetic-lettering, single-file native UI controls",
-  "license":"MIT",
-  "repository":{"type":"git","url":"git+https://github.com/brajesh31-dev/grit-type-controls.git"},
-  "exports":{
-    "./grit-clack-switch":"./controls/grit-clack-switch.js",
-    "./grit-rip-range":"./controls/grit-rip-range.js",
-    "./grit-thud-button":"./controls/grit-thud-button.js"
+  "name": "@brajesh31-dev/grit-type-controls",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Original kinetic-lettering, single-file native UI controls",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/grit-type-controls.git"
   },
-  "files":["controls","assets","README.md","LICENSE","docs","index.html","demo.html","gallery.css","gallery.js","catalog.js","NOTICE.md","CHANGELOG.md","LLM.txt"],
-  "scripts":{"check":"node tests/check.mjs","test":"node tests/browser.mjs","pack:local":"node scripts/pack-local.mjs","verify:install":"node scripts/verify-install.mjs"},
-  "devDependencies":{"playwright":"1.58.2"}
+  "exports": {
+    "./grit-clack-switch": "./controls/grit-clack-switch.js",
+    "./grit-rip-range": "./controls/grit-rip-range.js",
+    "./grit-thud-button": "./controls/grit-thud-button.js",
+    "./grit-tik-check": "./controls/grit-tik-check.js",
+    "./grit-tap-field": "./controls/grit-tap-field.js",
+    "./grit-rumble-progress": "./controls/grit-rumble-progress.js"
+  },
+  "files": [
+    "controls",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "docs",
+    "index.html",
+    "demo.html",
+    "gallery.css",
+    "gallery.js",
+    "catalog.js",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "LLM.txt"
+  ],
+  "scripts": {
+    "check": "node tests/check.mjs",
+    "test": "node tests/browser.mjs",
+    "pack:local": "node scripts/pack-local.mjs",
+    "verify:install": "node scripts/verify-install.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2"
+  }
 }
