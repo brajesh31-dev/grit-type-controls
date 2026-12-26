@@ -8,5 +8,8 @@ export const ITEMS=[
  {slug:"grit-rumble-progress",tag:"grit-rumble-progress",title:"Rumble Progress",category:"Progress",description:"Six original print sections rise as the actual numeric progress reaches each threshold.",art:"rumble-ink.webp"},
  {slug:"grit-swish-inbox",tag:"grit-swish-inbox",title:"Swish Inbox",category:"Messages",description:"Swipe a real local sample record away, or archive by button; Undo restores its original place.",art:"swish-ink.webp"},
  {slug:"grit-pop-toast",tag:"grit-pop-toast",title:"Pop Toast",category:"Messages",description:"Caller-supplied notice unfolds from a kinetic print stamp, then collapses on dismiss.",art:"pop-ink.webp"},
- {slug:"grit-whirr-status",tag:"grit-whirr-status",title:"Whirr Status",category:"Status",description:"Eight caller-set states, each with its own print-rotor movement or stillness.",art:"whirr-ink.webp"}
+ {slug:"grit-whirr-status",tag:"grit-whirr-status",title:"Whirr Status",category:"Status",description:"Eight caller-set states, each with its own print-rotor movement or stillness.",art:"whirr-ink.webp"},
+ {slug:"grit-twaang-range",tag:"grit-twaang-range",title:"Twaang Range",category:"Ranges",description:"Two constrained native handles stretch and compress the painted elastic band.",art:"twaang-ink.webp"},
+ {slug:"grit-grrr-approve",tag:"grit-grrr-approve",title:"Grrr Approve",category:"Actions",description:"A heavy ink wedge follows a deliberate slide; partial release returns, full release confirms.",art:"grrr-ink.webp"},
+ {slug:"grit-zip-tabs",tag:"grit-zip-tabs",title:"Zip Tabs",category:"Navigation",description:"The printed direction blade races to the selected tab and reverses with actual panel state.",art:"zip-ink.webp"}
 ];
