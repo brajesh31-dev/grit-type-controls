@@ -9,5 +9,8 @@ All modules register a unique custom element. Use the standalone file directly w
 | `grit-tik-check` | `checked`/`value` boolean, `required`, `disabled`, `soundEnabled` | change |
 | `grit-tap-field` | `value` up to 48 code units, `required`, `disabled`, `soundEnabled` | input, change, commit (detail.value) |
 | `grit-rumble-progress` | `value` integer 0–100, `disabled`, `soundEnabled` | input, change |
+| `grit-swish-inbox` | `items` array {id,sender,text}; `value` archived IDs; `soundEnabled` | change, archive, restore |
+| `grit-pop-toast` | `show(message)`, `dismiss()`, `value` current message, `soundEnabled` | change, show, dismiss |
+| `grit-whirr-status` | `value` one of eight supported caller-set states | change |
  
 All are form-associated and support reset. Programmatic setters do not dispatch user-change events. See individual source for exact behavior.
