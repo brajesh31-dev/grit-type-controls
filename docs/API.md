@@ -1,0 +1,10 @@
+# API
+All modules register a unique custom element. Use the standalone file directly with a module script or import after installation.
+ 
+| Tag | Properties | Events |
+|---|---|---|
+| `grit-clack-switch` | `checked` / `value` boolean; `disabled` / initial `checked` attributes; `soundEnabled` | change |
+| `grit-rip-range` | `value` integer 0–100; `disabled` / initial `value` attributes | input, change |
+| `grit-thud-button` | `value` press count; `disabled`, `soundEnabled` | activate (detail.count), change |
+ 
+All are form-associated and support reset. Programmatic setters do not dispatch user-change events. See individual source for exact behavior.
