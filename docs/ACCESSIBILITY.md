@@ -1,0 +1,2 @@
+# Accessibility
+Native checkbox switch, range and button preserve keyboard, focus and pointer behavior. Visual ink art is decorative to assistive technology and labels are explicit. All controls expose real form values and work with reduced-motion preferences. Contact sound is optional and initially off. The browser suite covers keyboard, actual two-way drag and reset in three viewport widths under both motion preferences. New controls need a focused behavioral regression test before publication.
