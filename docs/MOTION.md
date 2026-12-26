@@ -57,5 +57,14 @@ Five real radio choices fill cumulative relief-print dies. On increasing selecti
 ### 15 Doki Like
 The pressed face is a heart-shaped button. The DOKI ink face expands across the crease on Like, then folds shut and exits when reversed. The actual boolean form value is local; no remote likes or fake counts.
  
+### 16 Flap Dropdown
+The lid hinges while the listbox unfolds beneath it. Its movement is tied to actual expanded state; selecting an option closes it and updates the form value. Escape, outside pointer and keyboard choices are handled without simulated clicks.
+ 
+### 17 Vrrrm Dial
+A handprinted rotor and detent arc follow a true 0–100 native value. A rotary drag in either direction, keyboard range or external setter produces exactly the same state. Contact ticks are local and optional; it does not play a music track.
+ 
+### 18 Murmur Mic
+Six original ink portions deform to a clearly labelled manual preview level or actual user-opted-in local microphone amplitude. The microphone is off by default; starting prompts the browser, stop/disconnect cancels and releases tracks. No recording, upload, playback or invented live result. Tests cover manual value and deterministic permission denial.
+ 
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
