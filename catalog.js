@@ -23,5 +23,8 @@ export const ITEMS=[
  {slug:"grit-thump-files",tag:"grit-thump-files",title:"Thump Files",category:"Fields",description:"Actual local file selection or drop, with byte-weighted ink impact, metadata and Remove. No upload.",art:"thump-ink.webp"},
  {slug:"grit-tick-countdown",tag:"grit-tick-countdown",title:"Tick Countdown",category:"Progress",description:"A real monotonic countdown turns an ink hand and stamps each elapsed second; pause, resume and reset.",art:"tick-ink.webp"},
  {slug:"grit-tunk-keypad",tag:"grit-tunk-keypad",title:"Tunk Keypad",category:"Fields",description:"Enter four digits in a native masked field or physical keypad; the ink strikes only real keystrokes. No credential verification.",art:"tunk-ink.webp",secret:true},
- {slug:"grit-ring-bell",tag:"grit-ring-bell",title:"Ring Bell",category:"Messages",description:"Caller-set unread count drives actual bell resonance and badge; demo sample count and clear are explicit.",art:"ring-ink.webp"}
+ {slug:"grit-ring-bell",tag:"grit-ring-bell",title:"Ring Bell",category:"Messages",description:"Caller-set unread count drives actual bell resonance and badge; demo sample count and clear are explicit.",art:"ring-ink.webp"},
+ {"slug":"grit-clip-copy","title":"Clip Copy","category":"Actions","description":"Actual Clipboard API success stamps the reference; unavailable permission selects text for manual copy.","art":"clip-ink.webp","tag":"grit-clip-copy"},
+ {"slug":"grit-peel-password","title":"Peel Password","category":"Fields","description":"The paper tab peels back to change an actual native password field; hide restores the mask without changing value.","art":"peel-ink.webp","tag":"grit-peel-password","secret":true},
+ {"slug":"grit-scan-search","title":"Scan Search","category":"Fields","description":"Ink scan follows actual substring filtration, matching results and Clear.","art":"scan-ink.webp","tag":"grit-scan-search"}
 ];
