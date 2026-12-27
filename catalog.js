@@ -77,5 +77,8 @@ export const ITEMS=[
  {"slug":"grit-do-command","title":"Do Command","category":"Actions","description":"Keyboard-accessible command menu actually transforms local sample text and supports reset.","art":"do-ink.webp","tag":"grit-do-command","version":2},
  {"slug":"grit-branch-tree","title":"Branch Tree","category":"Navigation","description":"Native disclosure tree with actual independent branches and selected leaf.","art":"branch-ink.webp","tag":"grit-branch-tree"},
  {"slug":"grit-bind-pair","title":"Bind Pair","category":"Fields","description":"Actual paired choice with no duplicate finish, reversible swap and clear.","art":"bind-ink.webp","tag":"grit-bind-pair"},
- {"slug":"grit-slide-position","title":"Slide Position","category":"Ranges","description":"Actual bounded 2D positioning of original artwork, drag or native X/Y axes.","art":"slide-ink.webp","tag":"grit-slide-position"}
+ {"slug":"grit-slide-position","title":"Slide Position","category":"Ranges","description":"Actual bounded 2D positioning of original artwork, drag or native X/Y axes.","art":"slide-ink.webp","tag":"grit-slide-position"},
+ {"slug":"grit-frame-ratio","title":"Frame Ratio","category":"Switches","description":"Actual aspect-ratio selection with miniature native choices and real frame geometry.","art":"frame-ink.webp","tag":"grit-frame-ratio"},
+ {"slug":"grit-level-threshold","title":"Level Threshold","category":"Ranges","description":"Actual numeric threshold against local caller data with matching count.","art":"level-ink.webp","tag":"grit-level-threshold"},
+ {"slug":"grit-zoom-proof","title":"Zoom Proof","category":"Ranges","description":"Actual artwork scale from 50% to 200%, native range and reset with exact zoom state.","art":"zoom-ink.webp","tag":"grit-zoom-proof"}
 ];
