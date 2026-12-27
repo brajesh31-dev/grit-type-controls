@@ -44,5 +44,8 @@ export const ITEMS=[
  {"slug":"grit-mark-calendar","title":"Mark Calendar","category":"Fields","description":"Actual month and day selection, leap-year safe, with an ink mark on the selected date.","art":"mark-ink.webp","tag":"grit-mark-calendar"},
  {"slug":"grit-clock-time","title":"Tick Time","category":"Fields","description":"Real native minute time and an ink minute hand whose rotation follows exact local time and wraps midnight.","art":"clock-tick-ink.webp","tag":"grit-clock-time"},
  {"slug":"grit-loop-weekdays","title":"Loop Weekdays","category":"Switches","description":"Real recurrence weekdays with native multi-select, weekday/weekend presets and clear.","art":"loop-ink.webp","tag":"grit-loop-weekdays"},
- {"slug":"grit-type-number","title":"Type Number","category":"Fields","description":"Actual locale number formatting without changing the canonical numeric amount.","art":"type-ink.webp","tag":"grit-type-number"}
+ {"slug":"grit-type-number","title":"Type Number","category":"Fields","description":"Actual locale number formatting without changing the canonical numeric amount.","art":"type-ink.webp","tag":"grit-type-number"},
+ {"slug":"grit-ink-contrast","title":"Ink Contrast","category":"Fields","description":"Native foreground/background color choices, actual contrast ratio and recolored original ink glyph.","art":"ink-contrast-ink.webp","tag":"grit-ink-contrast"},
+ {"slug":"grit-bold-scale","title":"Bold Scale","category":"Ranges","description":"Real responsive font-size adjustment and the letterpress sample grows and shrinks with it.","art":"bold-ink.webp","tag":"grit-bold-scale"},
+ {"slug":"grit-align-type","title":"Align Type","category":"Switches","description":"Native alignment choice moves the actual text and an ink masthead across the page.","art":"align-ink.webp","tag":"grit-align-type"}
 ];
