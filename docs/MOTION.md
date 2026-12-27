@@ -138,5 +138,14 @@ The ink block rolls from the movement side as the actual page slice appears; the
 ### 42 Mark Calendar
 The mark is the selected day impression itself: descends, compresses and settles, lifts on deselection. Month navigation moves the real grid in opposite directions and preserves selected date.
 
+### 43 Tick Time
+The printed minute hand moves continuously in the actual time direction, with a subtle escapement expansion and reverse. Hour hand represents the same stored time; midnight wraps correctly.
+
+### 44 Loop Weekdays
+The word rides the occupancy rail as selected weekdays stretch the printed interval; removal changes both actual native state and the loop direction. Presets operate atomically.
+
+### 45 Type Number
+The type block strikes when a real number or locale changes, compresses at contact and returns. National grouping/decimal output comes from Intl.NumberFormat, not hardcoded examples.
+
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
