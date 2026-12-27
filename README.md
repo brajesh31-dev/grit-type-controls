@@ -2,7 +2,7 @@
 
 > Ink that moves, and means it.
 
-An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains 96 of a planned 99 distinct controls.
+An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The complete gallery contains 99 distinct controls.
 
 [Live gallery](https://brajesh31-dev.github.io/grit-type-controls/) · [Installation](docs/INSTALL.md) · [Motion handbook](docs/MOTION.md) · [Accessibility](docs/ACCESSIBILITY.md) · [API](docs/API.md)
 
@@ -108,6 +108,9 @@ An independent letterpress-inspired control library. Every control does real bro
 | Slug Field | Local URL path generated from an editable title, with explicit manual override and restoration. | `@brajesh31-dev/grit-slug-field` |
 | Log Scale | An actual base-ten logarithmic range with equal travel for each decade. | `@brajesh31-dev/grit-log-scale` |
 | Divide Pane | A draggable and keyboard-adjustable divider that changes the real dimensions of both panes. | `@brajesh31-dev/grit-divide-pane` |
+| Open Dialog | A native local modal with focus restoration, explicit confirmation and reversible approval. | `@brajesh31-dev/grit-open-dialog` |
+| Query Builder | A local query string using actual native percent encoding, with no navigation or request. | `@brajesh31-dev/grit-query-builder` |
+| Final Proof | A validated edition draft, explicit review and exact immutable approval snapshot with Undo. | `@brajesh31-dev/grit-final-proof` |
 
 ## Use without an installation
 
@@ -131,7 +134,7 @@ npm run pack:local
 npm run verify:install
 ```
 
-The test suite checks the actual form value and forward/reverse interactions at 930, 390 and 320 pixels, regular and reduced motion. Archive verification performs an offline npm install and exact source comparison. Package registry release will follow final verification after the full target is implemented.
+The test suite checks the actual form value and forward/reverse interactions at 930, 390 and 320 pixels, regular and reduced motion. Archive verification performs an offline npm install and exact source comparison. The release workflow checks the full target before publishing versioned archives and GitHub Packages. Check the linked release and registry for availability; npmjs.com is not a distribution target.
 
 ## Design decisions
 
