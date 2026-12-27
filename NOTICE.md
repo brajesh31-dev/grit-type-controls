@@ -6,3 +6,5 @@ Additional independently generated print words: CLIP, PEEL, SCAN.
 Additional independently generated print words: WHACK, FOLD, FLIP.
 
 Additional independently generated print words: ECHO, DATE, KNOT.
+
+Additional independently generated print words: CLAMP, SHUFF, STEP.
