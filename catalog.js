@@ -50,5 +50,8 @@ export const ITEMS=[
  {"slug":"grit-align-type","title":"Align Type","category":"Switches","description":"Native alignment choice moves the actual text and an ink masthead across the page.","art":"align-ink.webp","tag":"grit-align-type"},
  {"slug":"grit-lift-leading","title":"Lift Leading","category":"Ranges","description":"True line-height changes from a vertical range and the original lift lettering moves with the measured line gap.","art":"lift-ink.webp","tag":"grit-lift-leading"},
  {"slug":"grit-space-tracking","title":"Space Tracking","category":"Ranges","description":"Actual CSS letter spacing plus five individually spaced slices of the original print word.","art":"space-ink.webp","tag":"grit-space-tracking"},
- {"slug":"grit-swap-direction","title":"Swap Direction","category":"Switches","description":"Actual bidirectional native logical direction; the printed word moves between real leading edges.","art":"swap-direction-ink.webp","tag":"grit-swap-direction"}
+ {"slug":"grit-swap-direction","title":"Swap Direction","category":"Switches","description":"Actual bidirectional native logical direction; the printed word moves between real leading edges.","art":"swap-direction-ink.webp","tag":"grit-swap-direction"},
+ {"slug":"grit-fade-opacity","title":"Fade Opacity","category":"Ranges","description":"Real opacity from zero to 100 with transparent artwork over a checkerboard and actual presets.","art":"fade-ink.webp","tag":"grit-fade-opacity"},
+ {"slug":"grit-twist-angle","title":"Twist Angle","category":"Ranges","description":"Direct pointer manipulation of the actual artwork rotation and exact bounded native angle range.","art":"twist-ink.webp","tag":"grit-twist-angle"},
+ {"slug":"grit-trim-inset","title":"Trim Inset","category":"Ranges","description":"A real reversible crop masks original lettering and calculates retained bounding-box area.","art":"trim-ink.webp","tag":"grit-trim-inset"}
 ];
