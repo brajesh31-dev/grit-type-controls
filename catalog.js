@@ -89,5 +89,8 @@ export const ITEMS=[
  {"slug":"grit-grid-columns","title":"Grid Columns","category":"Switches","description":"Actual CSS grid columns and responsive FLIP movement of the printed tiles.","art":"grid-ink.webp","tag":"grit-grid-columns"},
  {"slug":"grit-mix-ink","title":"Mix Ink","category":"Ranges","description":"Exact RGB channel interpolation and a true recolored original lettering mask.","art":"mix-ink.webp","tag":"grit-mix-ink"},
  {"slug":"grit-blend-stop","title":"Blend Stop","category":"Ranges","description":"Real live gradient with a movable midpoint and a printed mask sharing the gradient.","art":"blend-ink.webp","tag":"grit-blend-stop"},
- {"slug":"grit-edge-stroke","title":"Edge Stroke","category":"Ranges","description":"Actual vector outline stroke thickness with a reactive original ink specimen.","art":"edge-ink.webp","tag":"grit-edge-stroke"}
+ {"slug":"grit-edge-stroke","title":"Edge Stroke","category":"Ranges","description":"Actual vector outline stroke thickness with a reactive original ink specimen.","art":"edge-ink.webp","tag":"grit-edge-stroke"},
+ {"slug":"grit-date-range","title":"Date Range","category":"Fields","description":"Two native date inputs with atomic order constraints and exact inclusive civil-day calculation.","art":"date-range-ink.webp","tag":"grit-date-range"},
+ {"slug":"grit-scroll-proof","title":"Scroll Proof","category":"Navigation","description":"Actual scroll position controlled by native scrolling, range and explicit Top/Bottom.","art":"scroll-ink.webp","tag":"grit-scroll-proof"},
+ {"slug":"grit-pose-scrub","title":"Pose Scrub","category":"Navigation","description":"Six real indexed artwork poses, manual scrub with optional explicit local playback.","art":"pose-ink.webp","tag":"grit-pose-scrub"}
 ];
