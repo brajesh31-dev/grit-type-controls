@@ -40,3 +40,5 @@ Additional independently generated print words: BRANCH, BIND, SLIDE.
 Additional independently generated print words: FRAME, LEVEL, ZOOM.
 
 Additional independently generated print words: CHECK, LINE, PING.
+
+Additional independently generated print words: MARGIN, SNAP, GRID.
