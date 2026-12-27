@@ -81,7 +81,10 @@
     "./grit-hush-snooze": "./controls/grit-hush-snooze.js",
     "./grit-row-select": "./controls/grit-row-select.js",
     "./grit-chord-shortcut": "./controls/grit-chord-shortcut.js",
-    "./grit-pin-record": "./controls/grit-pin-record.js"
+    "./grit-pin-record": "./controls/grit-pin-record.js",
+    "./grit-find-replace": "./controls/grit-find-replace.js",
+    "./grit-pack-density": "./controls/grit-pack-density.js",
+    "./grit-do-command": "./controls/grit-do-command.js"
   },
   "files": [
     "controls",
