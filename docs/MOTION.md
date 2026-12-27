@@ -120,5 +120,14 @@ Each moved paper row translates from its prior position while the staggered ink 
 ### 36 Step Proof
 The staircase impression hops from old to new step and lands with compression. Reverse travels in the opposite direction. Unconfirming a prior step invalidates downstream confirmations.
 
+### 37 Crack Accordion
+The real selected panel splits open under a fissure and ink shards rebound; switching or closing reverses the clip without stale reopen callbacks. Hidden panels are excluded from accessibility.
+
+### 38 Peek Tooltip
+The real description scales from its hinge as the printed word slides through its edge. Escape collapses it until another focus or pointer visit; reduced motion changes visibility instantly.
+
+### 39 Popover Seal
+A compressed pop impression springs as a real option tray opens around its upper-right hinge. Escape, outside click or selection close it, with intentional selection returning focus; no outside services.
+
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
