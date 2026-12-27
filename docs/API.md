@@ -21,15 +21,17 @@ All modules register a unique custom element. Use the standalone file directly w
 | `grit-flap-dropdown` | `value` paper/ink/plate/proof, `open`, `soundEnabled` | change |
 | `grit-vrrrm-dial` | `value` integer 0–100, `disabled`, `soundEnabled` | input, change |
 | `grit-murmur-mic` | `value` {mode,level}, `level`, `active`; `start()`, `stop()` | input, change |
- 
 | `grit-whoosh-send` | `value` local message text array; `soundEnabled` | message, undo, change |
 | `grit-krak-delete` | `value` local deletion boolean; `item` caller text; `soundEnabled` | delete, undo, change |
 | `grit-thump-files` | `value` local metadata array; `files` actual local File objects; `soundEnabled` | files, change |
- 
 | `grit-tick-countdown` | `value` {seconds,running,complete}, `duration` 1–90 seconds; `play()`, `pause()`, `soundEnabled` | input, change, complete |
 | `grit-tunk-keypad` | `value` local numeric string 0–4 digits, `count`, `required`, `disabled`, `soundEnabled` | input, change, complete (length only) |
 | `grit-ring-bell` | `count` / `value` integer 0–999; `soundEnabled` | change |
  
+| `grit-clip-copy` | `text` caller reference, `value` copied text or empty, `copy()`, `soundEnabled` | copied, change |
+| `grit-peel-password` | `value` local text, `visible`, `required`, `disabled`, `soundEnabled` | input, change, visibility |
+| `grit-scan-search` | `value` query, `items` caller list, `matches`, `soundEnabled` | input, change, results |
+
 Tunk Keypad is a masked local input, not authentication. The demo redacts the form value and prevents native form submission; it never stores, logs or sends PIN contents. A developer embedding the control may read the actual local form value, just as with a password input.
  
 Murmur Mic requests microphone permission only when explicitly started. It processes the local amplitude with an analyser node, never connects audio to output and never records or uploads samples; stop/disconnect closes tracks and the audio context. Manual preview is explicitly labelled and does not open a microphone. Automated tests verify preview and deterministic permission-denial behavior, not a real microphone recording.
