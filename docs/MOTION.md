@@ -300,5 +300,14 @@ The type grows and rises with the logarithmic exponent; returning to the first d
 ### 96 Divide Pane
 The lettered divider is the moving separator, bends in the direction of travel, and settles upright at the exact split.
 
+### 97 Open Dialog
+The OPEN strike pivots from its base as the actual dialog unfolds, with a distinct compression on dismiss. Escape and Cancel leave the prior state unchanged.
+
+### 98 Query Builder
+The compressed type slides through a print impression with the actual encoded query visible below; reset restores the original query.
+
+### 99 Final Proof
+The PROOF impression lightens during review, then presses down with anticipation, contact compression and settling only upon valid confirmation. Undo reverses the real state.
+
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
