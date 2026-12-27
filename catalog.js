@@ -83,5 +83,8 @@ export const ITEMS=[
  {"slug":"grit-zoom-proof","title":"Zoom Proof","category":"Ranges","description":"Actual artwork scale from 50% to 200%, native range and reset with exact zoom state.","art":"zoom-ink.webp","tag":"grit-zoom-proof"},
  {"slug":"grit-checklist-chain","title":"Checklist Chain","category":"Switches","description":"Actual prerequisite-ordered checklist; unchecking a step reverses all dependent completions.","art":"checklist-ink.webp","tag":"grit-checklist-chain"},
  {"slug":"grit-line-decoration","title":"Line Decoration","category":"Switches","description":"Independent native decoration choices apply actual CSS underline, overline and strike-through.","art":"line-ink.webp","tag":"grit-line-decoration"},
- {"slug":"grit-ping-channels","title":"Ping Channels","category":"Messages","description":"Actual local notification channel preferences filter a real in-memory sample notice queue.","art":"ping-ink.webp","tag":"grit-ping-channels"}
+ {"slug":"grit-ping-channels","title":"Ping Channels","category":"Messages","description":"Actual local notification channel preferences filter a real in-memory sample notice queue.","art":"ping-ink.webp","tag":"grit-ping-channels"},
+ {"slug":"grit-margin-proof","title":"Margin Proof","category":"Ranges","description":"Actual horizontal content padding and reversible printed margin guides.","art":"margin-ink.webp","tag":"grit-margin-proof"},
+ {"slug":"grit-snap-guides","title":"Snap Guides","category":"Ranges","description":"Actual raw position and ten-unit snapping; turning snap off restores raw precision.","art":"snap-ink.webp","tag":"grit-snap-guides"},
+ {"slug":"grit-grid-columns","title":"Grid Columns","category":"Switches","description":"Actual CSS grid columns and responsive FLIP movement of the printed tiles.","art":"grid-ink.webp","tag":"grit-grid-columns"}
 ];
