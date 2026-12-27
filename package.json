@@ -72,7 +72,10 @@
     "./grit-seal-review": "./controls/grit-seal-review.js",
     "./grit-rank-sort": "./controls/grit-rank-sort.js",
     "./grit-edit-record": "./controls/grit-edit-record.js",
-    "./grit-count-note": "./controls/grit-count-note.js"
+    "./grit-count-note": "./controls/grit-count-note.js",
+    "./grit-zone-clock": "./controls/grit-zone-clock.js",
+    "./grit-sift-priority": "./controls/grit-sift-priority.js",
+    "./grit-keep-preference": "./controls/grit-keep-preference.js"
   },
   "files": [
     "controls",
