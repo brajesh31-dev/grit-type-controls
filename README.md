@@ -2,7 +2,7 @@
 
 > Ink that moves, and means it.
 
-An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains 33 of a planned 99 distinct controls.
+An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains 36 of a planned 99 distinct controls.
 
 [Live gallery](https://brajesh31-dev.github.io/grit-type-controls/) · [Installation](docs/INSTALL.md) · [Motion handbook](docs/MOTION.md) · [Accessibility](docs/ACCESSIBILITY.md) · [API](docs/API.md)
 
@@ -45,6 +45,9 @@ An independent letterpress-inspired control library. Every control does real bro
 | Echo Email | Native email-format validation pulls the original echo print across the verification rail; no message is sent. | `@brajesh31-dev/grit-echo-email` |
 | Date Stamp | A real local date and bounded previous/next day buttons move the letterpress stamp. | `@brajesh31-dev/grit-date-stamp` |
 | Knot Tags | Unique bounded tags, remove and Undo with an animated tightening ink knot. | `@brajesh31-dev/grit-knot-tags` |
+| Clamp Pick | A limited native multi-choice picker lets the actual selected values occupy two ink-clamped slots. | `@brajesh31-dev/grit-clamp-pick` |
+| Shuff Order | Reorder actual print steps by drag or focus-preserving arrow controls, with Undo. | `@brajesh31-dev/grit-shuff-order` |
+| Step Proof | A prerequisite-gated real workflow stepper with backward navigation and local confirmation. | `@brajesh31-dev/grit-step-proof` |
 
 ## Use without an installation
 
