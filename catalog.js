@@ -29,5 +29,8 @@ export const ITEMS=[
  {"slug":"grit-scan-search","title":"Scan Search","category":"Fields","description":"Ink scan follows actual substring filtration, matching results and Clear.","art":"scan-ink.webp","tag":"grit-scan-search"},
  {"slug":"grit-whack-radio","title":"Whack Radio","category":"Switches","description":"A moving ink die strikes the selected native radio target.","art":"whack-ink.webp","tag":"grit-whack-radio"},
  {"slug":"grit-fold-group","title":"Fold Group","category":"Switches","description":"Three native print layer checkboxes with a mixed-state parent and folding ink panels.","art":"fold-ink.webp","tag":"grit-fold-group"},
- {"slug":"grit-flip-theme","title":"Flip Theme","category":"Switches","description":"A hinged lettering plate changes the actual sample theme colors.","art":"flip-ink.webp","tag":"grit-flip-theme"}
+ {"slug":"grit-flip-theme","title":"Flip Theme","category":"Switches","description":"A hinged lettering plate changes the actual sample theme colors.","art":"flip-ink.webp","tag":"grit-flip-theme"},
+ {"slug":"grit-echo-email","title":"Echo Email","category":"Fields","description":"Native email-format validation pulls the original echo print across the verification rail; no message is sent.","art":"echo-ink.webp","tag":"grit-echo-email"},
+ {"slug":"grit-date-stamp","title":"Date Stamp","category":"Fields","description":"A real local date and bounded previous/next day buttons move the letterpress stamp.","art":"date-ink.webp","tag":"grit-date-stamp"},
+ {"slug":"grit-knot-tags","title":"Knot Tags","category":"Fields","description":"Unique bounded tags, remove and Undo with an animated tightening ink knot.","art":"knot-ink.webp","tag":"grit-knot-tags"}
 ];
