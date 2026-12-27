@@ -111,5 +111,14 @@ The die descends, compresses, rebounds and settles onto the exact calendar date.
 ### 33 Knot Tags
 The knot stretches as a unique token is bound, tightens on contact and releases cleanly. Removing reverses its pull, Undo restores the real original order rather than presenting a decorative result.
 
+### 34 Clamp Pick
+The embossed word stretches, compresses and settles as a real choice fills a slot; removal reverses the clamp. Capacity disables unselected choices, never existing selections.
+
+### 35 Shuff Order
+Each moved paper row translates from its prior position while the staggered ink word shears across. Undo animates the reverse permutation; keyboard arrows preserve usable focus.
+
+### 36 Step Proof
+The staircase impression hops from old to new step and lands with compression. Reverse travels in the opposite direction. Unconfirming a prior step invalidates downstream confirmations.
+
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
