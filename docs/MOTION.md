@@ -192,5 +192,14 @@ The split word moves on the actual partition line while complementary ink fields
 ### 60 Seal Review
 The seal is the actual approved state marker. It drops on a reviewed unchanged snapshot and lifts if revoked or edited, never claiming a real print action.
 
+### 61 Rank Sort
+The original rows FLIP from measured earlier positions. The ink rank impression traverses the rack as sorting changes; original restores exact input ordering.
+
+### 62 Edit Record
+The edit imprint lands only on actual local save; discard retracts it. Switching record is disabled while an unsaved draft exists, so edits never silently disappear.
+
+### 63 Count Note
+The print word travels along the real count rail. Each of eight segments reflects actual length, and deleting or clearing reverses the same movement. Programmatic trim avoids trailing high surrogate.
+
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
