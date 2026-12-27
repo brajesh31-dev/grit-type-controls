@@ -96,6 +96,9 @@ No dependencies. Download individual JS modules from the gallery or use the loca
 | Date Range | `npm i @brajesh31-dev/grit-date-range` |
 | Scroll Proof | `npm i @brajesh31-dev/grit-scroll-proof` |
 | Pose Scrub | `npm i @brajesh31-dev/grit-pose-scrub` |
+| Slug Field | `npm i @brajesh31-dev/grit-slug-field` |
+| Log Scale | `npm i @brajesh31-dev/grit-log-scale` |
+| Divide Pane | `npm i @brajesh31-dev/grit-divide-pane` |
 | Entire library | `npm i @brajesh31-dev/grit-type-controls` |
  
 GitHub Packages uses `@brajesh31-dev:registry=https://npm.pkg.github.com`. Authenticate using your own approved GitHub package access where needed. These commands are not claims of publication until release verification completes.
