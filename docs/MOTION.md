@@ -264,5 +264,14 @@ The printed line marker expands or recoils as actual text decoration changes. Al
 ### 84 Ping Channels
 The ping imprint appears as a real channel adds matching notices and contracts when removed. No external messaging, permissions or network action occurs.
 
+### 85 Margin Proof
+Real CSS padding moves the full original print inset inward and back outward, and margin guide bands show exact selected geometry. Reset restores 12px.
+
+### 86 Snap Guides
+The original SNAP word follows raw position or the quantized guide. Snap on compresses on contact, and off restores the exact stored raw value.
+
+### 87 Grid Columns
+Reconfiguration moves the same original marked tiles between measured grid positions, preserving their ordering. Reversal restores the same elements and geometry.
+
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
