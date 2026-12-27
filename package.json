@@ -42,7 +42,10 @@
     "./grit-flip-theme": "./controls/grit-flip-theme.js",
     "./grit-echo-email": "./controls/grit-echo-email.js",
     "./grit-date-stamp": "./controls/grit-date-stamp.js",
-    "./grit-knot-tags": "./controls/grit-knot-tags.js"
+    "./grit-knot-tags": "./controls/grit-knot-tags.js",
+    "./grit-clamp-pick": "./controls/grit-clamp-pick.js",
+    "./grit-shuff-order": "./controls/grit-shuff-order.js",
+    "./grit-step-proof": "./controls/grit-step-proof.js"
   },
   "files": [
     "controls",
