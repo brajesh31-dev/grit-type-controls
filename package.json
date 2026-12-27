@@ -102,7 +102,10 @@
     "./grit-edge-stroke": "./controls/grit-edge-stroke.js",
     "./grit-date-range": "./controls/grit-date-range.js",
     "./grit-scroll-proof": "./controls/grit-scroll-proof.js",
-    "./grit-pose-scrub": "./controls/grit-pose-scrub.js"
+    "./grit-pose-scrub": "./controls/grit-pose-scrub.js",
+    "./grit-slug-field": "./controls/grit-slug-field.js",
+    "./grit-log-scale": "./controls/grit-log-scale.js",
+    "./grit-divide-pane": "./controls/grit-divide-pane.js"
   },
   "files": [
     "controls",
