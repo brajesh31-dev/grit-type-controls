@@ -45,10 +45,13 @@ All modules register a unique custom element. Use the standalone file directly w
 | `grit-trace-path` | `value` slash-separated local path, `path` array, soundEnabled | change |
 | `grit-turn-pages` | `value` integer page, `items` list, `visibleItems`, soundEnabled | change |
 | `grit-mark-calendar` | `value` ISO date or empty, soundEnabled, form reset | change |
-
 | `grit-clock-time` | `value` HH:MM, soundEnabled | input, change |
 | `grit-loop-weekdays` | `value` canonical selected weekday array, soundEnabled | change |
 | `grit-type-number` | `value` {amount,locale}, `formatted`, soundEnabled | change |
+
+| `grit-ink-contrast` | `value` {foreground,background}, `ratio`, soundEnabled | change |
+| `grit-bold-scale` | `value` 12–48px bounded step 2, soundEnabled | input, change |
+| `grit-align-type` | `value` left/center/right, soundEnabled | change |
 
 Tunk Keypad is a masked local input, not authentication. The demo redacts the form value and prevents native form submission; it never stores, logs or sends PIN contents. A developer embedding the control may read the actual local form value, just as with a password input.
  
