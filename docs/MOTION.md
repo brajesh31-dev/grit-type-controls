@@ -228,5 +228,14 @@ The CHORD print strikes only after a valid local modified letter/digit selection
 ### 72 Pin Record
 The ink pin marks a real selected record and moves with the actual reordering. Unpin lifts the stamp and FLIP restores the stable original position.
 
+### 73 Find Replace
+The search impression scans across actual replaced material and travels backward on Undo. Highlighted matches are literal and case-insensitive, never HTML or executable content.
+
+### 74 Pack Density
+The row heights expand and contract with real CSS and the printed word follows the selected density. Reversal travels through the same layout.
+
+### 75 Do Command
+The original action impression punches as a chosen command changes real local text. The menu uses focus and Escape; no external action or application command executes.
+
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
