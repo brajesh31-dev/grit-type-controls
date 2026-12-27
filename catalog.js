@@ -38,5 +38,8 @@ export const ITEMS=[
  {"slug":"grit-step-proof","title":"Step Proof","category":"Navigation","description":"A prerequisite-gated real workflow stepper with backward navigation and local confirmation.","art":"step-ink.webp","tag":"grit-step-proof"},
  {"slug":"grit-crack-accordion","title":"Crack Accordion","category":"Navigation","description":"Exclusive accordion panels with a moving ink fissure and reverse close.","art":"crack-ink.webp","tag":"grit-crack-accordion"},
  {"slug":"grit-peek-tooltip","title":"Peek Tooltip","category":"Messages","description":"A paper texture hint peeks out on keyboard focus, hover or tap, dismissible with Escape.","art":"peek-ink.webp","tag":"grit-peek-tooltip"},
- {"slug":"grit-popover-seal","title":"Popover Seal","category":"Fields","description":"An anchored proof-kind choice with real local value, dismiss, focus return and reverse ink disclosure.","art":"pop-over-ink.webp","tag":"grit-popover-seal"}
+ {"slug":"grit-popover-seal","title":"Popover Seal","category":"Fields","description":"An anchored proof-kind choice with real local value, dismiss, focus return and reverse ink disclosure.","art":"pop-over-ink.webp","tag":"grit-popover-seal"},
+ {"slug":"grit-trace-path","title":"Trace Path","category":"Navigation","description":"A real local hierarchical breadcrumb lets the ink trace ride the active path and return to ancestors.","art":"trace-ink.webp","tag":"grit-trace-path"},
+ {"slug":"grit-turn-pages","title":"Turn Pages","category":"Navigation","description":"Real bounded pagination of caller-provided local records with page-specific artwork motion.","art":"turn-ink.webp","tag":"grit-turn-pages"},
+ {"slug":"grit-mark-calendar","title":"Mark Calendar","category":"Fields","description":"Actual month and day selection, leap-year safe, with an ink mark on the selected date.","art":"mark-ink.webp","tag":"grit-mark-calendar"}
 ];
