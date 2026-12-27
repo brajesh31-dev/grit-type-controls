@@ -69,7 +69,10 @@
     "./grit-more-text": "./controls/grit-more-text.js",
     "./grit-tally-budget": "./controls/grit-tally-budget.js",
     "./grit-split-allocation": "./controls/grit-split-allocation.js",
-    "./grit-seal-review": "./controls/grit-seal-review.js"
+    "./grit-seal-review": "./controls/grit-seal-review.js",
+    "./grit-rank-sort": "./controls/grit-rank-sort.js",
+    "./grit-edit-record": "./controls/grit-edit-record.js",
+    "./grit-count-note": "./controls/grit-count-note.js"
   },
   "files": [
     "controls",
