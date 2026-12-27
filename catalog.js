@@ -74,5 +74,8 @@ export const ITEMS=[
  {"slug":"grit-pin-record","title":"Pin Record","category":"Actions","description":"Actual pinned records move to the top in stable order, unpin restores the original order.","art":"pin-ink.webp","tag":"grit-pin-record"},
  {"slug":"grit-find-replace","title":"Find Replace","category":"Fields","description":"Real local literal find/replace with safe text highlights and true undo.","art":"find-ink.webp","tag":"grit-find-replace"},
  {"slug":"grit-pack-density","title":"Pack Density","category":"Switches","description":"Actual compact, comfortable and cozy row density control with matching ink compression.","art":"pack-ink.webp","tag":"grit-pack-density"},
- {"slug":"grit-do-command","title":"Do Command","category":"Actions","description":"Keyboard-accessible command menu actually transforms local sample text and supports reset.","art":"do-ink.webp","tag":"grit-do-command"}
+ {"slug":"grit-do-command","title":"Do Command","category":"Actions","description":"Keyboard-accessible command menu actually transforms local sample text and supports reset.","art":"do-ink.webp","tag":"grit-do-command","version":2},
+ {"slug":"grit-branch-tree","title":"Branch Tree","category":"Navigation","description":"Native disclosure tree with actual independent branches and selected leaf.","art":"branch-ink.webp","tag":"grit-branch-tree"},
+ {"slug":"grit-bind-pair","title":"Bind Pair","category":"Fields","description":"Actual paired choice with no duplicate finish, reversible swap and clear.","art":"bind-ink.webp","tag":"grit-bind-pair"},
+ {"slug":"grit-slide-position","title":"Slide Position","category":"Ranges","description":"Actual bounded 2D positioning of original artwork, drag or native X/Y axes.","art":"slide-ink.webp","tag":"grit-slide-position"}
 ];
