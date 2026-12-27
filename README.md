@@ -2,7 +2,7 @@
 
 > Ink that moves, and means it.
 
-An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains 42 of a planned 99 distinct controls.
+An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains 45 of a planned 99 distinct controls.
 
 [Live gallery](https://brajesh31-dev.github.io/grit-type-controls/) · [Installation](docs/INSTALL.md) · [Motion handbook](docs/MOTION.md) · [Accessibility](docs/ACCESSIBILITY.md) · [API](docs/API.md)
 
@@ -54,6 +54,9 @@ An independent letterpress-inspired control library. Every control does real bro
 | Trace Path | A real local hierarchical breadcrumb lets the ink trace ride the active path and return to ancestors. | `@brajesh31-dev/grit-trace-path` |
 | Turn Pages | Real bounded pagination of caller-provided local records with page-specific artwork motion. | `@brajesh31-dev/grit-turn-pages` |
 | Mark Calendar | Actual month and day selection, leap-year safe, with an ink mark on the selected date. | `@brajesh31-dev/grit-mark-calendar` |
+| Tick Time | Real native minute time and an ink minute hand whose rotation follows exact local time and wraps midnight. | `@brajesh31-dev/grit-clock-time` |
+| Loop Weekdays | Real recurrence weekdays with native multi-select, weekday/weekend presets and clear. | `@brajesh31-dev/grit-loop-weekdays` |
+| Type Number | Actual locale number formatting without changing the canonical numeric amount. | `@brajesh31-dev/grit-type-number` |
 
 ## Use without an installation
 
