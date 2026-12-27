@@ -96,7 +96,10 @@
     "./grit-ping-channels": "./controls/grit-ping-channels.js",
     "./grit-margin-proof": "./controls/grit-margin-proof.js",
     "./grit-snap-guides": "./controls/grit-snap-guides.js",
-    "./grit-grid-columns": "./controls/grit-grid-columns.js"
+    "./grit-grid-columns": "./controls/grit-grid-columns.js",
+    "./grit-mix-ink": "./controls/grit-mix-ink.js",
+    "./grit-blend-stop": "./controls/grit-blend-stop.js",
+    "./grit-edge-stroke": "./controls/grit-edge-stroke.js"
   },
   "files": [
     "controls",
