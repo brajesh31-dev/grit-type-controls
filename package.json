@@ -105,7 +105,10 @@
     "./grit-pose-scrub": "./controls/grit-pose-scrub.js",
     "./grit-slug-field": "./controls/grit-slug-field.js",
     "./grit-log-scale": "./controls/grit-log-scale.js",
-    "./grit-divide-pane": "./controls/grit-divide-pane.js"
+    "./grit-divide-pane": "./controls/grit-divide-pane.js",
+    "./grit-open-dialog": "./controls/grit-open-dialog.js",
+    "./grit-query-builder": "./controls/grit-query-builder.js",
+    "./grit-final-proof": "./controls/grit-final-proof.js"
   },
   "files": [
     "controls",
