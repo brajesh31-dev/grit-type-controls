@@ -165,5 +165,14 @@ Individual slices of the single relief bitmap separate or compress with real tra
 ### 51 Swap Direction
 Switching direction sets native dir and logical text alignment. Measured print position travels across the real line and reverses, preserving bidi isolation for the multilingual text.
 
+### 52 Fade Opacity
+The word itself becomes transparent with the actual slider and reverses in the same layer. Zero truly hides the ink, and the checkerboard stays visible.
+
+### 53 Twist Angle
+The original word rotates around its registration pivot as the pointer rotates, with no interpolation during drag. Keyboard/range and step buttons control the same real angle; cancellation rolls back.
+
+### 54 Trim Inset
+The cut guides converge on the actual clip-path, while a low-opacity original marks the discarded area. Reverse expands the same crop. Retained rectangle area is calculated, not estimated visually.
+
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
