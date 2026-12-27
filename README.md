@@ -2,7 +2,7 @@
 
 > Ink that moves, and means it.
 
-An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains 36 of a planned 99 distinct controls.
+An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains 39 of a planned 99 distinct controls.
 
 [Live gallery](https://brajesh31-dev.github.io/grit-type-controls/) · [Installation](docs/INSTALL.md) · [Motion handbook](docs/MOTION.md) · [Accessibility](docs/ACCESSIBILITY.md) · [API](docs/API.md)
 
@@ -48,6 +48,9 @@ An independent letterpress-inspired control library. Every control does real bro
 | Clamp Pick | A limited native multi-choice picker lets the actual selected values occupy two ink-clamped slots. | `@brajesh31-dev/grit-clamp-pick` |
 | Shuff Order | Reorder actual print steps by drag or focus-preserving arrow controls, with Undo. | `@brajesh31-dev/grit-shuff-order` |
 | Step Proof | A prerequisite-gated real workflow stepper with backward navigation and local confirmation. | `@brajesh31-dev/grit-step-proof` |
+| Crack Accordion | Exclusive accordion panels with a moving ink fissure and reverse close. | `@brajesh31-dev/grit-crack-accordion` |
+| Peek Tooltip | A paper texture hint peeks out on keyboard focus, hover or tap, dismissible with Escape. | `@brajesh31-dev/grit-peek-tooltip` |
+| Popover Seal | An anchored proof-kind choice with real local value, dismiss, focus return and reverse ink disclosure. | `@brajesh31-dev/grit-popover-seal` |
 
 ## Use without an installation
 
