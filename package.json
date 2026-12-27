@@ -90,7 +90,10 @@
     "./grit-slide-position": "./controls/grit-slide-position.js",
     "./grit-frame-ratio": "./controls/grit-frame-ratio.js",
     "./grit-level-threshold": "./controls/grit-level-threshold.js",
-    "./grit-zoom-proof": "./controls/grit-zoom-proof.js"
+    "./grit-zoom-proof": "./controls/grit-zoom-proof.js",
+    "./grit-checklist-chain": "./controls/grit-checklist-chain.js",
+    "./grit-line-decoration": "./controls/grit-line-decoration.js",
+    "./grit-ping-channels": "./controls/grit-ping-channels.js"
   },
   "files": [
     "controls",
