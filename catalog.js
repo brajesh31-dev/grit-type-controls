@@ -65,5 +65,8 @@ export const ITEMS=[
  {"slug":"grit-count-note","title":"Count Note","category":"Fields","description":"Actual bounded native textarea with a code-unit count and a moving eight-segment ink ruler.","art":"count-ink.webp","tag":"grit-count-note"},
  {"slug":"grit-zone-clock","title":"Zone Clock","category":"Fields","description":"Actual projection of one UTC instant into selected IANA time zone, including calendar rollover.","art":"zone-ink.webp","tag":"grit-zone-clock"},
  {"slug":"grit-sift-priority","title":"Sift Priority","category":"Actions","description":"Real local priority filter with matching counts and exact caller-provided records.","art":"sift-ink.webp","tag":"grit-sift-priority"},
- {"slug":"grit-keep-preference","title":"Keep Preference","category":"Switches","description":"Real localStorage preference saved, restored and forgotten explicitly with honest storage status.","art":"keep-ink.webp","tag":"grit-keep-preference"}
+ {"slug":"grit-keep-preference","title":"Keep Preference","category":"Switches","description":"Real localStorage preference saved, restored and forgotten explicitly with honest storage status.","art":"keep-ink.webp","tag":"grit-keep-preference"},
+ {"slug":"grit-span-timeline","title":"Span Timeline","category":"Ranges","description":"Real inclusive interval filter with constrained native range handles and actual records.","art":"span-ink.webp","tag":"grit-span-timeline"},
+ {"slug":"grit-meas-units","title":"Meas Units","category":"Fields","description":"Actual mm/cm/in conversion preserves a canonical millimetre measurement.","art":"meas-ink.webp","tag":"grit-meas-units"},
+ {"slug":"grit-hush-snooze","title":"Hush Snooze","category":"Messages","description":"Actual local sample notice deferral with monotonic deadline and immediate restore.","art":"hush-ink.webp","tag":"grit-hush-snooze"}
 ];
