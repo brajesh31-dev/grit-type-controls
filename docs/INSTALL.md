@@ -24,6 +24,9 @@ No dependencies. Download individual JS modules from the gallery or use the loca
 | Whoosh Send | `npm i @brajesh31-dev/grit-whoosh-send` |
 | Krak Delete | `npm i @brajesh31-dev/grit-krak-delete` |
 | Thump Files | `npm i @brajesh31-dev/grit-thump-files` |
+| Tick Countdown | `npm i @brajesh31-dev/grit-tick-countdown` |
+| Tunk Keypad | `npm i @brajesh31-dev/grit-tunk-keypad` |
+| Ring Bell | `npm i @brajesh31-dev/grit-ring-bell` |
 | Entire library | `npm i @brajesh31-dev/grit-type-controls` |
  
 GitHub Packages uses `@brajesh31-dev:registry=https://npm.pkg.github.com`. Authenticate using your own approved GitHub package access where needed. These commands are not claims of publication until release verification completes.
