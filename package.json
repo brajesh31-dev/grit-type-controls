@@ -36,7 +36,10 @@
     "./grit-ring-bell": "./controls/grit-ring-bell.js",
     "./grit-clip-copy": "./controls/grit-clip-copy.js",
     "./grit-peel-password": "./controls/grit-peel-password.js",
-    "./grit-scan-search": "./controls/grit-scan-search.js"
+    "./grit-scan-search": "./controls/grit-scan-search.js",
+    "./grit-whack-radio": "./controls/grit-whack-radio.js",
+    "./grit-fold-group": "./controls/grit-fold-group.js",
+    "./grit-flip-theme": "./controls/grit-flip-theme.js"
   },
   "files": [
     "controls",
