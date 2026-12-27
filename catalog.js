@@ -62,5 +62,8 @@ export const ITEMS=[
  {"slug":"grit-seal-review","title":"Seal Review","category":"Actions","description":"Real draft review, local snapshot confirmation, and revocation; changes invalidate confirmation.","art":"seal-ink.webp","tag":"grit-seal-review"},
  {"slug":"grit-rank-sort","title":"Rank Sort","category":"Actions","description":"Actual stable local sort modes preserve tied original order and visually move the records.","art":"rank-ink.webp","tag":"grit-rank-sort"},
  {"slug":"grit-edit-record","title":"Edit Record","category":"Fields","description":"Two independent local metadata records with explicit Save/Discard and unsaved navigation protection.","art":"edit-ink.webp","tag":"grit-edit-record"},
- {"slug":"grit-count-note","title":"Count Note","category":"Fields","description":"Actual bounded native textarea with a code-unit count and a moving eight-segment ink ruler.","art":"count-ink.webp","tag":"grit-count-note"}
+ {"slug":"grit-count-note","title":"Count Note","category":"Fields","description":"Actual bounded native textarea with a code-unit count and a moving eight-segment ink ruler.","art":"count-ink.webp","tag":"grit-count-note"},
+ {"slug":"grit-zone-clock","title":"Zone Clock","category":"Fields","description":"Actual projection of one UTC instant into selected IANA time zone, including calendar rollover.","art":"zone-ink.webp","tag":"grit-zone-clock"},
+ {"slug":"grit-sift-priority","title":"Sift Priority","category":"Actions","description":"Real local priority filter with matching counts and exact caller-provided records.","art":"sift-ink.webp","tag":"grit-sift-priority"},
+ {"slug":"grit-keep-preference","title":"Keep Preference","category":"Switches","description":"Real localStorage preference saved, restored and forgotten explicitly with honest storage status.","art":"keep-ink.webp","tag":"grit-keep-preference"}
 ];
