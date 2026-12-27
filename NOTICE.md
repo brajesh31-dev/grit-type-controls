@@ -36,3 +36,5 @@ Additional independently generated print words: ROW, CHORD, PIN.
 Additional independently generated print words: FIND, PACK, DO.
 
 Additional independently generated print words: BRANCH, BIND, SLIDE.
+
+Additional independently generated print words: FRAME, LEVEL, ZOOM.
