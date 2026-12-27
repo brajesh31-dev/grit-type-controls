@@ -78,6 +78,9 @@ No dependencies. Download individual JS modules from the gallery or use the loca
 | Find Replace | `npm i @brajesh31-dev/grit-find-replace` |
 | Pack Density | `npm i @brajesh31-dev/grit-pack-density` |
 | Do Command | `npm i @brajesh31-dev/grit-do-command` |
+| Branch Tree | `npm i @brajesh31-dev/grit-branch-tree` |
+| Bind Pair | `npm i @brajesh31-dev/grit-bind-pair` |
+| Slide Position | `npm i @brajesh31-dev/grit-slide-position` |
 | Entire library | `npm i @brajesh31-dev/grit-type-controls` |
  
 GitHub Packages uses `@brajesh31-dev:registry=https://npm.pkg.github.com`. Authenticate using your own approved GitHub package access where needed. These commands are not claims of publication until release verification completes.
