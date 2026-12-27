@@ -41,5 +41,8 @@ export const ITEMS=[
  {"slug":"grit-popover-seal","title":"Popover Seal","category":"Fields","description":"An anchored proof-kind choice with real local value, dismiss, focus return and reverse ink disclosure.","art":"pop-over-ink.webp","tag":"grit-popover-seal"},
  {"slug":"grit-trace-path","title":"Trace Path","category":"Navigation","description":"A real local hierarchical breadcrumb lets the ink trace ride the active path and return to ancestors.","art":"trace-ink.webp","tag":"grit-trace-path"},
  {"slug":"grit-turn-pages","title":"Turn Pages","category":"Navigation","description":"Real bounded pagination of caller-provided local records with page-specific artwork motion.","art":"turn-ink.webp","tag":"grit-turn-pages"},
- {"slug":"grit-mark-calendar","title":"Mark Calendar","category":"Fields","description":"Actual month and day selection, leap-year safe, with an ink mark on the selected date.","art":"mark-ink.webp","tag":"grit-mark-calendar"}
+ {"slug":"grit-mark-calendar","title":"Mark Calendar","category":"Fields","description":"Actual month and day selection, leap-year safe, with an ink mark on the selected date.","art":"mark-ink.webp","tag":"grit-mark-calendar"},
+ {"slug":"grit-clock-time","title":"Tick Time","category":"Fields","description":"Real native minute time and an ink minute hand whose rotation follows exact local time and wraps midnight.","art":"clock-tick-ink.webp","tag":"grit-clock-time"},
+ {"slug":"grit-loop-weekdays","title":"Loop Weekdays","category":"Switches","description":"Real recurrence weekdays with native multi-select, weekday/weekend presets and clear.","art":"loop-ink.webp","tag":"grit-loop-weekdays"},
+ {"slug":"grit-type-number","title":"Type Number","category":"Fields","description":"Actual locale number formatting without changing the canonical numeric amount.","art":"type-ink.webp","tag":"grit-type-number"}
 ];
