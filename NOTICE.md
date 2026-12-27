@@ -44,3 +44,5 @@ Additional independently generated print words: CHECK, LINE, PING.
 Additional independently generated print words: MARGIN, SNAP, GRID.
 
 Additional independently generated print words: MIX, BLEND, EDGE.
+
+Additional independently generated print words: RANGE, SCROLL, POSE.
