@@ -26,3 +26,5 @@ Additional independently generated print words: SHIP, REW, MORE.
 Additional independently generated print words: TALLY, SPLIT, SEAL.
 
 Additional independently generated print words: RANK, EDIT, COUNT.
+
+Additional independently generated print words: ZONE, SIFT, KEEP.
