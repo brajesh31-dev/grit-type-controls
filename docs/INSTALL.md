@@ -39,6 +39,9 @@ No dependencies. Download individual JS modules from the gallery or use the loca
 | Clamp Pick | `npm i @brajesh31-dev/grit-clamp-pick` |
 | Shuff Order | `npm i @brajesh31-dev/grit-shuff-order` |
 | Step Proof | `npm i @brajesh31-dev/grit-step-proof` |
+| Crack Accordion | `npm i @brajesh31-dev/grit-crack-accordion` |
+| Peek Tooltip | `npm i @brajesh31-dev/grit-peek-tooltip` |
+| Popover Seal | `npm i @brajesh31-dev/grit-popover-seal` |
 | Entire library | `npm i @brajesh31-dev/grit-type-controls` |
  
 GitHub Packages uses `@brajesh31-dev:registry=https://npm.pkg.github.com`. Authenticate using your own approved GitHub package access where needed. These commands are not claims of publication until release verification completes.
