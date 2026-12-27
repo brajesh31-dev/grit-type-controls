@@ -2,7 +2,7 @@
 
 > Ink that moves, and means it.
 
-An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains 69 of a planned 99 distinct controls.
+An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains 72 of a planned 99 distinct controls.
 
 [Live gallery](https://brajesh31-dev.github.io/grit-type-controls/) · [Installation](docs/INSTALL.md) · [Motion handbook](docs/MOTION.md) · [Accessibility](docs/ACCESSIBILITY.md) · [API](docs/API.md)
 
@@ -81,6 +81,9 @@ An independent letterpress-inspired control library. Every control does real bro
 | Span Timeline | Real inclusive interval filter with constrained native range handles and actual records. | `@brajesh31-dev/grit-span-timeline` |
 | Meas Units | Actual mm/cm/in conversion preserves a canonical millimetre measurement. | `@brajesh31-dev/grit-meas-units` |
 | Hush Snooze | Actual local sample notice deferral with monotonic deadline and immediate restore. | `@brajesh31-dev/grit-hush-snooze` |
+| Row Select | Actual native table row selection and mixed parent state; selected IDs and copy quantity match. | `@brajesh31-dev/grit-row-select` |
+| Chord Shortcut | Explicitly focused one-chord selection with clear/cancel; no global key capture or command execution. | `@brajesh31-dev/grit-chord-shortcut` |
+| Pin Record | Actual pinned records move to the top in stable order, unpin restores the original order. | `@brajesh31-dev/grit-pin-record` |
 
 ## Use without an installation
 
