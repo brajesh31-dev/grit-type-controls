@@ -282,5 +282,14 @@ The stop marker follows the actual gradient stop; its original relief-print mask
 ### 90 Edge Stroke
 Stroke width alters the real SVG text outline. The hand-cut EDGE impression expands or contracts in local response without changing the actual exact stroke value.
 
+### 91 Date Range
+The printed date range grows or compresses with the actual inclusive duration. Crossing the other endpoint moves it atomically and the user sees the exact corrected native dates.
+
+### 92 Scroll Proof
+The lettering itself acts as the visual scroll thumb and follows the true viewport offset. Both the actual content and range stay synchronized in reverse.
+
+### 93 Pose Scrub
+The same original art performs six anticipation, strike and settle poses. Selecting a frame pauses and presents its exact transform, playback is explicit with a slower reduced-motion interval.
+
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
