@@ -219,5 +219,14 @@ The ruler impression compresses and advances whenever the actual numeric value o
 ### 69 Hush Snooze
 The HUSH print covers the actual deferred notice and retracts on Restore or expiry. The deadline uses monotonic elapsed time, not a simulated count or real notification service.
 
+### 70 Row Select
+Each actual selected row gains its own ink impression; deselection retracts the mark while parent selection staggers only changing rows. The sum reflects actual selected records.
+
+### 71 Chord Shortcut
+The CHORD print strikes only after a valid local modified letter/digit selection. Escape or blur cancels; an unmodified key never records a text value.
+
+### 72 Pin Record
+The ink pin marks a real selected record and moves with the actual reordering. Unpin lifts the stamp and FLIP restores the stable original position.
+
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
