@@ -59,5 +59,8 @@ export const ITEMS=[
  {"slug":"grit-more-text","title":"More Text","category":"Messages","description":"Real text disclosure whose print lettering is the actual read-more button, reversible and keyboard accessible.","art":"more-ink.webp","tag":"grit-more-text"},
  {"slug":"grit-tally-budget","title":"Tally Budget","category":"Fields","description":"Actual integer shared proof budget for two item quantities, with a real capacity meter.","art":"tally-ink.webp","tag":"grit-tally-budget"},
  {"slug":"grit-split-allocation","title":"Split Allocation","category":"Ranges","description":"Real conserved 12-slot allocation with an ink boundary that follows both directions.","art":"split-ink.webp","tag":"grit-split-allocation","version":2},
- {"slug":"grit-seal-review","title":"Seal Review","category":"Actions","description":"Real draft review, local snapshot confirmation, and revocation; changes invalidate confirmation.","art":"seal-ink.webp","tag":"grit-seal-review"}
+ {"slug":"grit-seal-review","title":"Seal Review","category":"Actions","description":"Real draft review, local snapshot confirmation, and revocation; changes invalidate confirmation.","art":"seal-ink.webp","tag":"grit-seal-review"},
+ {"slug":"grit-rank-sort","title":"Rank Sort","category":"Actions","description":"Actual stable local sort modes preserve tied original order and visually move the records.","art":"rank-ink.webp","tag":"grit-rank-sort"},
+ {"slug":"grit-edit-record","title":"Edit Record","category":"Fields","description":"Two independent local metadata records with explicit Save/Discard and unsaved navigation protection.","art":"edit-ink.webp","tag":"grit-edit-record"},
+ {"slug":"grit-count-note","title":"Count Note","category":"Fields","description":"Actual bounded native textarea with a code-unit count and a moving eight-segment ink ruler.","art":"count-ink.webp","tag":"grit-count-note"}
 ];
