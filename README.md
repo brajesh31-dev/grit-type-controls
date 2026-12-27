@@ -2,7 +2,7 @@
 
 > Ink that moves, and means it.
 
-An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains 54 of a planned 99 distinct controls.
+An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains 57 of a planned 99 distinct controls.
 
 [Live gallery](https://brajesh31-dev.github.io/grit-type-controls/) · [Installation](docs/INSTALL.md) · [Motion handbook](docs/MOTION.md) · [Accessibility](docs/ACCESSIBILITY.md) · [API](docs/API.md)
 
@@ -66,6 +66,9 @@ An independent letterpress-inspired control library. Every control does real bro
 | Fade Opacity | Real opacity from zero to 100 with transparent artwork over a checkerboard and actual presets. | `@brajesh31-dev/grit-fade-opacity` |
 | Twist Angle | Direct pointer manipulation of the actual artwork rotation and exact bounded native angle range. | `@brajesh31-dev/grit-twist-angle` |
 | Trim Inset | A real reversible crop masks original lettering and calculates retained bounding-box area. | `@brajesh31-dev/grit-trim-inset` |
+| Ship Export | Real local CSV/JSON file download with exact preview and original dispatch lettering. | `@brajesh31-dev/grit-ship-export` |
+| Rew History | Real bounded local edit history, undo, redo, and branch truncation. | `@brajesh31-dev/grit-rew-history` |
+| More Text | Real text disclosure whose print lettering is the actual read-more button, reversible and keyboard accessible. | `@brajesh31-dev/grit-more-text` |
 
 ## Use without an installation
 
