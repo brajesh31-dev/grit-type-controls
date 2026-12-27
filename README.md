@@ -2,7 +2,7 @@
 
 > Ink that moves, and means it.
 
-An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains 45 of a planned 99 distinct controls.
+An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains 48 of a planned 99 distinct controls.
 
 [Live gallery](https://brajesh31-dev.github.io/grit-type-controls/) · [Installation](docs/INSTALL.md) · [Motion handbook](docs/MOTION.md) · [Accessibility](docs/ACCESSIBILITY.md) · [API](docs/API.md)
 
@@ -57,6 +57,9 @@ An independent letterpress-inspired control library. Every control does real bro
 | Tick Time | Real native minute time and an ink minute hand whose rotation follows exact local time and wraps midnight. | `@brajesh31-dev/grit-clock-time` |
 | Loop Weekdays | Real recurrence weekdays with native multi-select, weekday/weekend presets and clear. | `@brajesh31-dev/grit-loop-weekdays` |
 | Type Number | Actual locale number formatting without changing the canonical numeric amount. | `@brajesh31-dev/grit-type-number` |
+| Ink Contrast | Native foreground/background color choices, actual contrast ratio and recolored original ink glyph. | `@brajesh31-dev/grit-ink-contrast` |
+| Bold Scale | Real responsive font-size adjustment and the letterpress sample grows and shrinks with it. | `@brajesh31-dev/grit-bold-scale` |
+| Align Type | Native alignment choice moves the actual text and an ink masthead across the page. | `@brajesh31-dev/grit-align-type` |
 
 ## Use without an installation
 
