@@ -34,3 +34,5 @@ Additional independently generated print words: SPAN, MEAS, HUSH.
 Additional independently generated print words: ROW, CHORD, PIN.
 
 Additional independently generated print words: FIND, PACK, DO.
+
+Additional independently generated print words: BRANCH, BIND, SLIDE.
