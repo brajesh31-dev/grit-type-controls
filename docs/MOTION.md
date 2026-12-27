@@ -93,5 +93,14 @@ Opening rotates the peel tab and lifts its lettering while changing the native i
 ### 27 Scan Search
 The printed scan passes across the actual locally filtered list. Result highlights correspond to exact substrings; a deletion reverses the motion, Clear restores the real list, and no network is used.
 
+### 28 Whack Radio
+The die shifts directly between three real radio choices, lifts, compresses on contact, rebounds and settles. Keyboard arrows and reverse selection share the same mechanism.
+
+### 29 Fold Group
+Individual proof panels hinge open on selection and fold back on removal; parent selection staggers changed impressions only. Mixed state comes from actual checkbox values.
+
+### 30 Flip Theme
+The moving lettering flips through its narrow edge in opposite directions; the real preview switches text and paper colors and settles. Repeated interactions cancel stale motions.
+
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
