@@ -129,5 +129,14 @@ The real description scales from its hinge as the printed word slides through it
 ### 39 Popover Seal
 A compressed pop impression springs as a real option tray opens around its upper-right hinge. Escape, outside click or selection close it, with intentional selection returning focus; no outside services.
 
+### 40 Trace Path
+The trace advances with actual child selection and folds backward when the ancestor is selected. Available children are derived from the active node, and focus follows the breadcrumb.
+
+### 41 Turn Pages
+The ink block rolls from the movement side as the actual page slice appears; the prior and next directions reverse the roll. End boundaries remain disabled.
+
+### 42 Mark Calendar
+The mark is the selected day impression itself: descends, compresses and settles, lifts on deselection. Month navigation moves the real grid in opposite directions and preserves selected date.
+
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
