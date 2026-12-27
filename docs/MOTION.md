@@ -147,5 +147,14 @@ The word rides the occupancy rail as selected weekdays stretch the printed inter
 ### 45 Type Number
 The type block strikes when a real number or locale changes, compresses at contact and returns. National grouping/decimal output comes from Intl.NumberFormat, not hardcoded examples.
 
+### 46 Ink Contrast
+The actual foreground ink fills the original word mask and moves as a color changes or swaps. Contrast is computed from standard relative luminance, not a fixed badge.
+
+### 47 Bold Scale
+The glyph and the real sample text scale directly with the range; expansion and contraction compress in opposite directions while the numeric value remains exact.
+
+### 48 Align Type
+The actual text-align changes, while the letterpress heading travels from its prior measured position. Reverse navigates the same line, with cancellation on rapid switching.
+
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
