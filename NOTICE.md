@@ -38,3 +38,5 @@ Additional independently generated print words: FIND, PACK, DO.
 Additional independently generated print words: BRANCH, BIND, SLIDE.
 
 Additional independently generated print words: FRAME, LEVEL, ZOOM.
+
+Additional independently generated print words: CHECK, LINE, PING.
