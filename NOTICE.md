@@ -48,3 +48,5 @@ Additional independently generated print words: MIX, BLEND, EDGE.
 Additional independently generated print words: RANGE, SCROLL, POSE.
 
 Additional independently generated print words: SLUG, LOG, DIVIDE.
+
+Additional independently generated print words: OPEN, QUERY, PROOF.
