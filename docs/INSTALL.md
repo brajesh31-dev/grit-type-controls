@@ -48,6 +48,9 @@ No dependencies. Download individual JS modules from the gallery or use the loca
 | Tick Time | `npm i @brajesh31-dev/grit-clock-time` |
 | Loop Weekdays | `npm i @brajesh31-dev/grit-loop-weekdays` |
 | Type Number | `npm i @brajesh31-dev/grit-type-number` |
+| Ink Contrast | `npm i @brajesh31-dev/grit-ink-contrast` |
+| Bold Scale | `npm i @brajesh31-dev/grit-bold-scale` |
+| Align Type | `npm i @brajesh31-dev/grit-align-type` |
 | Entire library | `npm i @brajesh31-dev/grit-type-controls` |
  
 GitHub Packages uses `@brajesh31-dev:registry=https://npm.pkg.github.com`. Authenticate using your own approved GitHub package access where needed. These commands are not claims of publication until release verification completes.
