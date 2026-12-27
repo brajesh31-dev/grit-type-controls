@@ -60,6 +60,9 @@ No dependencies. Download individual JS modules from the gallery or use the loca
 | Ship Export | `npm i @brajesh31-dev/grit-ship-export` |
 | Rew History | `npm i @brajesh31-dev/grit-rew-history` |
 | More Text | `npm i @brajesh31-dev/grit-more-text` |
+| Tally Budget | `npm i @brajesh31-dev/grit-tally-budget` |
+| Split Allocation | `npm i @brajesh31-dev/grit-split-allocation` |
+| Seal Review | `npm i @brajesh31-dev/grit-seal-review` |
 | Entire library | `npm i @brajesh31-dev/grit-type-controls` |
  
 GitHub Packages uses `@brajesh31-dev:registry=https://npm.pkg.github.com`. Authenticate using your own approved GitHub package access where needed. These commands are not claims of publication until release verification completes.
