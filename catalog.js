@@ -53,5 +53,8 @@ export const ITEMS=[
  {"slug":"grit-swap-direction","title":"Swap Direction","category":"Switches","description":"Actual bidirectional native logical direction; the printed word moves between real leading edges.","art":"swap-direction-ink.webp","tag":"grit-swap-direction"},
  {"slug":"grit-fade-opacity","title":"Fade Opacity","category":"Ranges","description":"Real opacity from zero to 100 with transparent artwork over a checkerboard and actual presets.","art":"fade-ink.webp","tag":"grit-fade-opacity"},
  {"slug":"grit-twist-angle","title":"Twist Angle","category":"Ranges","description":"Direct pointer manipulation of the actual artwork rotation and exact bounded native angle range.","art":"twist-ink.webp","tag":"grit-twist-angle"},
- {"slug":"grit-trim-inset","title":"Trim Inset","category":"Ranges","description":"A real reversible crop masks original lettering and calculates retained bounding-box area.","art":"trim-ink.webp","tag":"grit-trim-inset"}
+ {"slug":"grit-trim-inset","title":"Trim Inset","category":"Ranges","description":"A real reversible crop masks original lettering and calculates retained bounding-box area.","art":"trim-ink.webp","tag":"grit-trim-inset"},
+ {"slug":"grit-ship-export","title":"Ship Export","category":"Actions","description":"Real local CSV/JSON file download with exact preview and original dispatch lettering.","art":"ship-ink.webp","tag":"grit-ship-export"},
+ {"slug":"grit-rew-history","title":"Rew History","category":"Actions","description":"Real bounded local edit history, undo, redo, and branch truncation.","art":"rew-ink.webp","tag":"grit-rew-history"},
+ {"slug":"grit-more-text","title":"More Text","category":"Messages","description":"Real text disclosure whose print lettering is the actual read-more button, reversible and keyboard accessible.","art":"more-ink.webp","tag":"grit-more-text"}
 ];
