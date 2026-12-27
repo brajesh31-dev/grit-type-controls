@@ -51,6 +51,9 @@ No dependencies. Download individual JS modules from the gallery or use the loca
 | Ink Contrast | `npm i @brajesh31-dev/grit-ink-contrast` |
 | Bold Scale | `npm i @brajesh31-dev/grit-bold-scale` |
 | Align Type | `npm i @brajesh31-dev/grit-align-type` |
+| Lift Leading | `npm i @brajesh31-dev/grit-lift-leading` |
+| Space Tracking | `npm i @brajesh31-dev/grit-space-tracking` |
+| Swap Direction | `npm i @brajesh31-dev/grit-swap-direction` |
 | Entire library | `npm i @brajesh31-dev/grit-type-controls` |
  
 GitHub Packages uses `@brajesh31-dev:registry=https://npm.pkg.github.com`. Authenticate using your own approved GitHub package access where needed. These commands are not claims of publication until release verification completes.
