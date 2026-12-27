@@ -80,5 +80,8 @@ export const ITEMS=[
  {"slug":"grit-slide-position","title":"Slide Position","category":"Ranges","description":"Actual bounded 2D positioning of original artwork, drag or native X/Y axes.","art":"slide-ink.webp","tag":"grit-slide-position"},
  {"slug":"grit-frame-ratio","title":"Frame Ratio","category":"Switches","description":"Actual aspect-ratio selection with miniature native choices and real frame geometry.","art":"frame-ink.webp","tag":"grit-frame-ratio"},
  {"slug":"grit-level-threshold","title":"Level Threshold","category":"Ranges","description":"Actual numeric threshold against local caller data with matching count.","art":"level-ink.webp","tag":"grit-level-threshold"},
- {"slug":"grit-zoom-proof","title":"Zoom Proof","category":"Ranges","description":"Actual artwork scale from 50% to 200%, native range and reset with exact zoom state.","art":"zoom-ink.webp","tag":"grit-zoom-proof"}
+ {"slug":"grit-zoom-proof","title":"Zoom Proof","category":"Ranges","description":"Actual artwork scale from 50% to 200%, native range and reset with exact zoom state.","art":"zoom-ink.webp","tag":"grit-zoom-proof"},
+ {"slug":"grit-checklist-chain","title":"Checklist Chain","category":"Switches","description":"Actual prerequisite-ordered checklist; unchecking a step reverses all dependent completions.","art":"checklist-ink.webp","tag":"grit-checklist-chain"},
+ {"slug":"grit-line-decoration","title":"Line Decoration","category":"Switches","description":"Independent native decoration choices apply actual CSS underline, overline and strike-through.","art":"line-ink.webp","tag":"grit-line-decoration"},
+ {"slug":"grit-ping-channels","title":"Ping Channels","category":"Messages","description":"Actual local notification channel preferences filter a real in-memory sample notice queue.","art":"ping-ink.webp","tag":"grit-ping-channels"}
 ];
