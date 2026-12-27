@@ -255,5 +255,14 @@ The ink LEVEL is the real moving threshold line; bars are highlighted by their a
 ### 81 Zoom Proof
 The lettering itself scales around its optical registration pivot; the viewport clips only as a meaningful zoom. Reset returns exact 100% and reverse uses the same continuous transform.
 
+### 82 Checklist Chain
+Each real checkbox becomes an ink check impression. Undo retracts all dependent stamps in reverse and disables future unavailable steps.
+
+### 83 Line Decoration
+The printed line marker expands or recoils as actual text decoration changes. All native selections are independent and can coexist.
+
+### 84 Ping Channels
+The ping imprint appears as a real channel adds matching notices and contracts when removed. No external messaging, permissions or network action occurs.
+
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
