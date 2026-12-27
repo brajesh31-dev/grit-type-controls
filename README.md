@@ -2,7 +2,7 @@
 
 > Ink that moves, and means it.
 
-An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains 27 of a planned 99 distinct controls.
+An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains 30 of a planned 99 distinct controls.
 
 [Live gallery](https://brajesh31-dev.github.io/grit-type-controls/) · [Installation](docs/INSTALL.md) · [Motion handbook](docs/MOTION.md) · [Accessibility](docs/ACCESSIBILITY.md) · [API](docs/API.md)
 
@@ -39,6 +39,9 @@ An independent letterpress-inspired control library. Every control does real bro
 | Clip Copy | Actual Clipboard API success stamps the reference; unavailable permission selects text for manual copy. | `@brajesh31-dev/grit-clip-copy` |
 | Peel Password | The paper tab peels back to change an actual native password field; hide restores the mask without changing value. | `@brajesh31-dev/grit-peel-password` |
 | Scan Search | Ink scan follows actual substring filtration, matching results and Clear. | `@brajesh31-dev/grit-scan-search` |
+| Whack Radio | A moving ink die strikes the selected native radio target. | `@brajesh31-dev/grit-whack-radio` |
+| Fold Group | Three native print layer checkboxes with a mixed-state parent and folding ink panels. | `@brajesh31-dev/grit-fold-group` |
+| Flip Theme | A hinged lettering plate changes the actual sample theme colors. | `@brajesh31-dev/grit-flip-theme` |
 
 ## Use without an installation
 
