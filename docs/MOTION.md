@@ -102,5 +102,14 @@ Individual proof panels hinge open on selection and fold back on removal; parent
 ### 30 Flip Theme
 The moving lettering flips through its narrow edge in opposite directions; the real preview switches text and paper colors and settles. Repeated interactions cancel stale motions.
 
+### 31 Echo Email
+Invalid format remains a quiet crossed tray. Actual native valid format causes a stretched echo impression to slide and compress; becoming invalid reverses the printed ribbon without claiming deliverability.
+
+### 32 Date Stamp
+The die descends, compresses, rebounds and settles onto the exact calendar date. Prior and next day have opposite entry angles; UTC civil arithmetic preserves leap days and DST boundaries.
+
+### 33 Knot Tags
+The knot stretches as a unique token is bound, tightens on contact and releases cleanly. Removing reverses its pull, Undo restores the real original order rather than presenting a decorative result.
+
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
