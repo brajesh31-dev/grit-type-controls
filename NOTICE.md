@@ -2,3 +2,5 @@
 Original hand-lettered sprite sheet generated for this project with the built-in image generation tool, then cropped and converted to individual transparent WebP assets. The words CLACK, RRRIP, THUD, TIK, TAP, RUMBLE, SWISH, POP, WHIRR, TWAANG, GRRR, ZIP, KA-CHUNK, SPARK, DOKI, FLAP, VRRRM, MURMUR, WHOOSH, KRAK, THUMP, TICK, TUNK and RING were created independently; no third-party artwork, code or recordings are included. Source is MIT. Audio effects, where enabled, are short original synthesized non-musical noise transients.
 
 Additional independently generated print words: CLIP, PEEL, SCAN.
+
+Additional independently generated print words: WHACK, FOLD, FLIP.
