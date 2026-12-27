@@ -81,6 +81,9 @@ No dependencies. Download individual JS modules from the gallery or use the loca
 | Branch Tree | `npm i @brajesh31-dev/grit-branch-tree` |
 | Bind Pair | `npm i @brajesh31-dev/grit-bind-pair` |
 | Slide Position | `npm i @brajesh31-dev/grit-slide-position` |
+| Frame Ratio | `npm i @brajesh31-dev/grit-frame-ratio` |
+| Level Threshold | `npm i @brajesh31-dev/grit-level-threshold` |
+| Zoom Proof | `npm i @brajesh31-dev/grit-zoom-proof` |
 | Entire library | `npm i @brajesh31-dev/grit-type-controls` |
  
 GitHub Packages uses `@brajesh31-dev:registry=https://npm.pkg.github.com`. Authenticate using your own approved GitHub package access where needed. These commands are not claims of publication until release verification completes.
