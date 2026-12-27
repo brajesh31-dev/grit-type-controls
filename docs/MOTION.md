@@ -183,5 +183,14 @@ The ink tape reels in opposite directions for actual undo and redo. Apply advanc
 ### 57 More Text
 The lettered button expands as hidden text is revealed and folds back on collapse, while assistive semantics track the actual state. Short content needs no control.
 
+### 58 Tally Budget
+The capacitated tally marks follow the actual number of units. The ink stamp lands on add and retreats on remove. Disabled buttons protect the 12-unit total.
+
+### 59 Split Allocation
+The split word moves on the actual partition line while complementary ink fields expand and compress. Each state sums exactly to 12 and the native range is fully reversible.
+
+### 60 Seal Review
+The seal is the actual approved state marker. It drops on a reviewed unchanged snapshot and lifts if revoked or edited, never claiming a real print action.
+
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
