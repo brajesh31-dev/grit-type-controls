@@ -27,10 +27,13 @@ All modules register a unique custom element. Use the standalone file directly w
 | `grit-tick-countdown` | `value` {seconds,running,complete}, `duration` 1–90 seconds; `play()`, `pause()`, `soundEnabled` | input, change, complete |
 | `grit-tunk-keypad` | `value` local numeric string 0–4 digits, `count`, `required`, `disabled`, `soundEnabled` | input, change, complete (length only) |
 | `grit-ring-bell` | `count` / `value` integer 0–999; `soundEnabled` | change |
- 
 | `grit-clip-copy` | `text` caller reference, `value` copied text or empty, `copy()`, `soundEnabled` | copied, change |
 | `grit-peel-password` | `value` local text, `visible`, `required`, `disabled`, `soundEnabled` | input, change, visibility |
 | `grit-scan-search` | `value` query, `items` caller list, `matches`, `soundEnabled` | input, change, results |
+
+| `grit-whack-radio` | `value` proof/matte/gloss, form reset | change |
+| `grit-fold-group` | `value` array of selected layers, form reset | change |
+| `grit-flip-theme` | `value` light/dark, form reset | change |
 
 Tunk Keypad is a masked local input, not authentication. The demo redacts the form value and prevents native form submission; it never stores, logs or sends PIN contents. A developer embedding the control may read the actual local form value, just as with a password input.
  
