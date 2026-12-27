@@ -22,3 +22,5 @@ Additional independently generated print words: LIFT, SPACE, SWAP.
 Additional independently generated print words: FADE, TWIST, TRIM.
 
 Additional independently generated print words: SHIP, REW, MORE.
+
+Additional independently generated print words: TALLY, SPLIT, SEAL.
