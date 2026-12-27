@@ -68,5 +68,8 @@ export const ITEMS=[
  {"slug":"grit-keep-preference","title":"Keep Preference","category":"Switches","description":"Real localStorage preference saved, restored and forgotten explicitly with honest storage status.","art":"keep-ink.webp","tag":"grit-keep-preference"},
  {"slug":"grit-span-timeline","title":"Span Timeline","category":"Ranges","description":"Real inclusive interval filter with constrained native range handles and actual records.","art":"span-ink.webp","tag":"grit-span-timeline"},
  {"slug":"grit-meas-units","title":"Meas Units","category":"Fields","description":"Actual mm/cm/in conversion preserves a canonical millimetre measurement.","art":"meas-ink.webp","tag":"grit-meas-units"},
- {"slug":"grit-hush-snooze","title":"Hush Snooze","category":"Messages","description":"Actual local sample notice deferral with monotonic deadline and immediate restore.","art":"hush-ink.webp","tag":"grit-hush-snooze"}
+ {"slug":"grit-hush-snooze","title":"Hush Snooze","category":"Messages","description":"Actual local sample notice deferral with monotonic deadline and immediate restore.","art":"hush-ink.webp","tag":"grit-hush-snooze"},
+ {"slug":"grit-row-select","title":"Row Select","category":"Switches","description":"Actual native table row selection and mixed parent state; selected IDs and copy quantity match.","art":"row-ink.webp","tag":"grit-row-select"},
+ {"slug":"grit-chord-shortcut","title":"Chord Shortcut","category":"Fields","description":"Explicitly focused one-chord selection with clear/cancel; no global key capture or command execution.","art":"chord-ink.webp","tag":"grit-chord-shortcut"},
+ {"slug":"grit-pin-record","title":"Pin Record","category":"Actions","description":"Actual pinned records move to the top in stable order, unpin restores the original order.","art":"pin-ink.webp","tag":"grit-pin-record"}
 ];
