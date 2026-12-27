@@ -66,6 +66,9 @@ No dependencies. Download individual JS modules from the gallery or use the loca
 | Rank Sort | `npm i @brajesh31-dev/grit-rank-sort` |
 | Edit Record | `npm i @brajesh31-dev/grit-edit-record` |
 | Count Note | `npm i @brajesh31-dev/grit-count-note` |
+| Zone Clock | `npm i @brajesh31-dev/grit-zone-clock` |
+| Sift Priority | `npm i @brajesh31-dev/grit-sift-priority` |
+| Keep Preference | `npm i @brajesh31-dev/grit-keep-preference` |
 | Entire library | `npm i @brajesh31-dev/grit-type-controls` |
  
 GitHub Packages uses `@brajesh31-dev:registry=https://npm.pkg.github.com`. Authenticate using your own approved GitHub package access where needed. These commands are not claims of publication until release verification completes.
