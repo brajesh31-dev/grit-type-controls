@@ -2,7 +2,7 @@
 
 > Ink that moves, and means it.
 
-An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains 39 of a planned 99 distinct controls.
+An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains 42 of a planned 99 distinct controls.
 
 [Live gallery](https://brajesh31-dev.github.io/grit-type-controls/) · [Installation](docs/INSTALL.md) · [Motion handbook](docs/MOTION.md) · [Accessibility](docs/ACCESSIBILITY.md) · [API](docs/API.md)
 
@@ -51,6 +51,9 @@ An independent letterpress-inspired control library. Every control does real bro
 | Crack Accordion | Exclusive accordion panels with a moving ink fissure and reverse close. | `@brajesh31-dev/grit-crack-accordion` |
 | Peek Tooltip | A paper texture hint peeks out on keyboard focus, hover or tap, dismissible with Escape. | `@brajesh31-dev/grit-peek-tooltip` |
 | Popover Seal | An anchored proof-kind choice with real local value, dismiss, focus return and reverse ink disclosure. | `@brajesh31-dev/grit-popover-seal` |
+| Trace Path | A real local hierarchical breadcrumb lets the ink trace ride the active path and return to ancestors. | `@brajesh31-dev/grit-trace-path` |
+| Turn Pages | Real bounded pagination of caller-provided local records with page-specific artwork motion. | `@brajesh31-dev/grit-turn-pages` |
+| Mark Calendar | Actual month and day selection, leap-year safe, with an ink mark on the selected date. | `@brajesh31-dev/grit-mark-calendar` |
 
 ## Use without an installation
 
