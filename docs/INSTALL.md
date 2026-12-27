@@ -63,6 +63,9 @@ No dependencies. Download individual JS modules from the gallery or use the loca
 | Tally Budget | `npm i @brajesh31-dev/grit-tally-budget` |
 | Split Allocation | `npm i @brajesh31-dev/grit-split-allocation` |
 | Seal Review | `npm i @brajesh31-dev/grit-seal-review` |
+| Rank Sort | `npm i @brajesh31-dev/grit-rank-sort` |
+| Edit Record | `npm i @brajesh31-dev/grit-edit-record` |
+| Count Note | `npm i @brajesh31-dev/grit-count-note` |
 | Entire library | `npm i @brajesh31-dev/grit-type-controls` |
  
 GitHub Packages uses `@brajesh31-dev:registry=https://npm.pkg.github.com`. Authenticate using your own approved GitHub package access where needed. These commands are not claims of publication until release verification completes.
