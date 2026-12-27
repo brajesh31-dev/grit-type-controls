@@ -2,7 +2,7 @@
 
 > Ink that moves, and means it.
 
-An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains 60 of a planned 99 distinct controls.
+An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains 63 of a planned 99 distinct controls.
 
 [Live gallery](https://brajesh31-dev.github.io/grit-type-controls/) · [Installation](docs/INSTALL.md) · [Motion handbook](docs/MOTION.md) · [Accessibility](docs/ACCESSIBILITY.md) · [API](docs/API.md)
 
@@ -72,6 +72,9 @@ An independent letterpress-inspired control library. Every control does real bro
 | Tally Budget | Actual integer shared proof budget for two item quantities, with a real capacity meter. | `@brajesh31-dev/grit-tally-budget` |
 | Split Allocation | Real conserved 12-slot allocation with an ink boundary that follows both directions. | `@brajesh31-dev/grit-split-allocation` |
 | Seal Review | Real draft review, local snapshot confirmation, and revocation; changes invalidate confirmation. | `@brajesh31-dev/grit-seal-review` |
+| Rank Sort | Actual stable local sort modes preserve tied original order and visually move the records. | `@brajesh31-dev/grit-rank-sort` |
+| Edit Record | Two independent local metadata records with explicit Save/Discard and unsaved navigation protection. | `@brajesh31-dev/grit-edit-record` |
+| Count Note | Actual bounded native textarea with a code-unit count and a moving eight-segment ink ruler. | `@brajesh31-dev/grit-count-note` |
 
 ## Use without an installation
 
