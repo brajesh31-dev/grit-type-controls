@@ -84,7 +84,10 @@
     "./grit-pin-record": "./controls/grit-pin-record.js",
     "./grit-find-replace": "./controls/grit-find-replace.js",
     "./grit-pack-density": "./controls/grit-pack-density.js",
-    "./grit-do-command": "./controls/grit-do-command.js"
+    "./grit-do-command": "./controls/grit-do-command.js",
+    "./grit-branch-tree": "./controls/grit-branch-tree.js",
+    "./grit-bind-pair": "./controls/grit-bind-pair.js",
+    "./grit-slide-position": "./controls/grit-slide-position.js"
   },
   "files": [
     "controls",
