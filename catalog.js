@@ -86,5 +86,8 @@ export const ITEMS=[
  {"slug":"grit-ping-channels","title":"Ping Channels","category":"Messages","description":"Actual local notification channel preferences filter a real in-memory sample notice queue.","art":"ping-ink.webp","tag":"grit-ping-channels"},
  {"slug":"grit-margin-proof","title":"Margin Proof","category":"Ranges","description":"Actual horizontal content padding and reversible printed margin guides.","art":"margin-ink.webp","tag":"grit-margin-proof"},
  {"slug":"grit-snap-guides","title":"Snap Guides","category":"Ranges","description":"Actual raw position and ten-unit snapping; turning snap off restores raw precision.","art":"snap-ink.webp","tag":"grit-snap-guides"},
- {"slug":"grit-grid-columns","title":"Grid Columns","category":"Switches","description":"Actual CSS grid columns and responsive FLIP movement of the printed tiles.","art":"grid-ink.webp","tag":"grit-grid-columns"}
+ {"slug":"grit-grid-columns","title":"Grid Columns","category":"Switches","description":"Actual CSS grid columns and responsive FLIP movement of the printed tiles.","art":"grid-ink.webp","tag":"grit-grid-columns"},
+ {"slug":"grit-mix-ink","title":"Mix Ink","category":"Ranges","description":"Exact RGB channel interpolation and a true recolored original lettering mask.","art":"mix-ink.webp","tag":"grit-mix-ink"},
+ {"slug":"grit-blend-stop","title":"Blend Stop","category":"Ranges","description":"Real live gradient with a movable midpoint and a printed mask sharing the gradient.","art":"blend-ink.webp","tag":"grit-blend-stop"},
+ {"slug":"grit-edge-stroke","title":"Edge Stroke","category":"Ranges","description":"Actual vector outline stroke thickness with a reactive original ink specimen.","art":"edge-ink.webp","tag":"grit-edge-stroke"}
 ];
