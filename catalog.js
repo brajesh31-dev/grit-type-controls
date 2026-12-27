@@ -56,5 +56,8 @@ export const ITEMS=[
  {"slug":"grit-trim-inset","title":"Trim Inset","category":"Ranges","description":"A real reversible crop masks original lettering and calculates retained bounding-box area.","art":"trim-ink.webp","tag":"grit-trim-inset"},
  {"slug":"grit-ship-export","title":"Ship Export","category":"Actions","description":"Real local CSV/JSON file download with exact preview and original dispatch lettering.","art":"ship-ink.webp","tag":"grit-ship-export"},
  {"slug":"grit-rew-history","title":"Rew History","category":"Actions","description":"Real bounded local edit history, undo, redo, and branch truncation.","art":"rew-ink.webp","tag":"grit-rew-history"},
- {"slug":"grit-more-text","title":"More Text","category":"Messages","description":"Real text disclosure whose print lettering is the actual read-more button, reversible and keyboard accessible.","art":"more-ink.webp","tag":"grit-more-text"}
+ {"slug":"grit-more-text","title":"More Text","category":"Messages","description":"Real text disclosure whose print lettering is the actual read-more button, reversible and keyboard accessible.","art":"more-ink.webp","tag":"grit-more-text"},
+ {"slug":"grit-tally-budget","title":"Tally Budget","category":"Fields","description":"Actual integer shared proof budget for two item quantities, with a real capacity meter.","art":"tally-ink.webp","tag":"grit-tally-budget"},
+ {"slug":"grit-split-allocation","title":"Split Allocation","category":"Ranges","description":"Real conserved 12-slot allocation with an ink boundary that follows both directions.","art":"split-ink.webp","tag":"grit-split-allocation"},
+ {"slug":"grit-seal-review","title":"Seal Review","category":"Actions","description":"Real draft review, local snapshot confirmation, and revocation; changes invalidate confirmation.","art":"seal-ink.webp","tag":"grit-seal-review"}
 ];
