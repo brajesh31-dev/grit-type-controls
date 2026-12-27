@@ -26,5 +26,8 @@ export const ITEMS=[
  {slug:"grit-ring-bell",tag:"grit-ring-bell",title:"Ring Bell",category:"Messages",description:"Caller-set unread count drives actual bell resonance and badge; demo sample count and clear are explicit.",art:"ring-ink.webp"},
  {"slug":"grit-clip-copy","title":"Clip Copy","category":"Actions","description":"Actual Clipboard API success stamps the reference; unavailable permission selects text for manual copy.","art":"clip-ink.webp","tag":"grit-clip-copy"},
  {"slug":"grit-peel-password","title":"Peel Password","category":"Fields","description":"The paper tab peels back to change an actual native password field; hide restores the mask without changing value.","art":"peel-ink.webp","tag":"grit-peel-password","secret":true},
- {"slug":"grit-scan-search","title":"Scan Search","category":"Fields","description":"Ink scan follows actual substring filtration, matching results and Clear.","art":"scan-ink.webp","tag":"grit-scan-search"}
+ {"slug":"grit-scan-search","title":"Scan Search","category":"Fields","description":"Ink scan follows actual substring filtration, matching results and Clear.","art":"scan-ink.webp","tag":"grit-scan-search"},
+ {"slug":"grit-whack-radio","title":"Whack Radio","category":"Switches","description":"A moving ink die strikes the selected native radio target.","art":"whack-ink.webp","tag":"grit-whack-radio"},
+ {"slug":"grit-fold-group","title":"Fold Group","category":"Switches","description":"Three native print layer checkboxes with a mixed-state parent and folding ink panels.","art":"fold-ink.webp","tag":"grit-fold-group"},
+ {"slug":"grit-flip-theme","title":"Flip Theme","category":"Switches","description":"A hinged lettering plate changes the actual sample theme colors.","art":"flip-ink.webp","tag":"grit-flip-theme"}
 ];
