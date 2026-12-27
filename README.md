@@ -2,7 +2,7 @@
 
 > Ink that moves, and means it.
 
-An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains 81 of a planned 99 distinct controls.
+An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains 84 of a planned 99 distinct controls.
 
 [Live gallery](https://brajesh31-dev.github.io/grit-type-controls/) · [Installation](docs/INSTALL.md) · [Motion handbook](docs/MOTION.md) · [Accessibility](docs/ACCESSIBILITY.md) · [API](docs/API.md)
 
@@ -93,6 +93,9 @@ An independent letterpress-inspired control library. Every control does real bro
 | Frame Ratio | Actual aspect-ratio selection with miniature native choices and real frame geometry. | `@brajesh31-dev/grit-frame-ratio` |
 | Level Threshold | Actual numeric threshold against local caller data with matching count. | `@brajesh31-dev/grit-level-threshold` |
 | Zoom Proof | Actual artwork scale from 50% to 200%, native range and reset with exact zoom state. | `@brajesh31-dev/grit-zoom-proof` |
+| Checklist Chain | Actual prerequisite-ordered checklist; unchecking a step reverses all dependent completions. | `@brajesh31-dev/grit-checklist-chain` |
+| Line Decoration | Independent native decoration choices apply actual CSS underline, overline and strike-through. | `@brajesh31-dev/grit-line-decoration` |
+| Ping Channels | Actual local notification channel preferences filter a real in-memory sample notice queue. | `@brajesh31-dev/grit-ping-channels` |
 
 ## Use without an installation
 
