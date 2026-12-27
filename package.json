@@ -54,7 +54,10 @@
     "./grit-mark-calendar": "./controls/grit-mark-calendar.js",
     "./grit-clock-time": "./controls/grit-clock-time.js",
     "./grit-loop-weekdays": "./controls/grit-loop-weekdays.js",
-    "./grit-type-number": "./controls/grit-type-number.js"
+    "./grit-type-number": "./controls/grit-type-number.js",
+    "./grit-ink-contrast": "./controls/grit-ink-contrast.js",
+    "./grit-bold-scale": "./controls/grit-bold-scale.js",
+    "./grit-align-type": "./controls/grit-align-type.js"
   },
   "files": [
     "controls",
