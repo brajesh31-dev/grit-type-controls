@@ -273,5 +273,14 @@ The original SNAP word follows raw position or the quantized guide. Snap on comp
 ### 87 Grid Columns
 Reconfiguration moves the same original marked tiles between measured grid positions, preserving their ordering. Reversal restores the same elements and geometry.
 
+### 88 Mix Ink
+The original printed shape itself changes through mathematically interpolated sRGB color, not a decorative overlay. Endpoints are exactly the two swatches.
+
+### 89 Blend Stop
+The stop marker follows the actual gradient stop; its original relief-print mask changes consistently and the same control reverses to center.
+
+### 90 Edge Stroke
+Stroke width alters the real SVG text outline. The hand-cut EDGE impression expands or contracts in local response without changing the actual exact stroke value.
+
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
