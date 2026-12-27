@@ -2,7 +2,7 @@
 
 > Ink that moves, and means it.
 
-An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains 93 of a planned 99 distinct controls.
+An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains 96 of a planned 99 distinct controls.
 
 [Live gallery](https://brajesh31-dev.github.io/grit-type-controls/) · [Installation](docs/INSTALL.md) · [Motion handbook](docs/MOTION.md) · [Accessibility](docs/ACCESSIBILITY.md) · [API](docs/API.md)
 
@@ -105,6 +105,9 @@ An independent letterpress-inspired control library. Every control does real bro
 | Date Range | Two native date inputs with atomic order constraints and exact inclusive civil-day calculation. | `@brajesh31-dev/grit-date-range` |
 | Scroll Proof | Actual scroll position controlled by native scrolling, range and explicit Top/Bottom. | `@brajesh31-dev/grit-scroll-proof` |
 | Pose Scrub | Six real indexed artwork poses, manual scrub with optional explicit local playback. | `@brajesh31-dev/grit-pose-scrub` |
+| Slug Field | Local URL path generated from an editable title, with explicit manual override and restoration. | `@brajesh31-dev/grit-slug-field` |
+| Log Scale | An actual base-ten logarithmic range with equal travel for each decade. | `@brajesh31-dev/grit-log-scale` |
+| Divide Pane | A draggable and keyboard-adjustable divider that changes the real dimensions of both panes. | `@brajesh31-dev/grit-divide-pane` |
 
 ## Use without an installation
 
