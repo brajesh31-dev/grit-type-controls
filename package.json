@@ -33,7 +33,10 @@
     "./grit-thump-files": "./controls/grit-thump-files.js",
     "./grit-tick-countdown": "./controls/grit-tick-countdown.js",
     "./grit-tunk-keypad": "./controls/grit-tunk-keypad.js",
-    "./grit-ring-bell": "./controls/grit-ring-bell.js"
+    "./grit-ring-bell": "./controls/grit-ring-bell.js",
+    "./grit-clip-copy": "./controls/grit-clip-copy.js",
+    "./grit-peel-password": "./controls/grit-peel-password.js",
+    "./grit-scan-search": "./controls/grit-scan-search.js"
   },
   "files": [
     "controls",
