@@ -45,6 +45,9 @@ No dependencies. Download individual JS modules from the gallery or use the loca
 | Trace Path | `npm i @brajesh31-dev/grit-trace-path` |
 | Turn Pages | `npm i @brajesh31-dev/grit-turn-pages` |
 | Mark Calendar | `npm i @brajesh31-dev/grit-mark-calendar` |
+| Tick Time | `npm i @brajesh31-dev/grit-clock-time` |
+| Loop Weekdays | `npm i @brajesh31-dev/grit-loop-weekdays` |
+| Type Number | `npm i @brajesh31-dev/grit-type-number` |
 | Entire library | `npm i @brajesh31-dev/grit-type-controls` |
  
 GitHub Packages uses `@brajesh31-dev:registry=https://npm.pkg.github.com`. Authenticate using your own approved GitHub package access where needed. These commands are not claims of publication until release verification completes.
