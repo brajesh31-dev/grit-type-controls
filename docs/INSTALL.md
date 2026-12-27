@@ -84,6 +84,9 @@ No dependencies. Download individual JS modules from the gallery or use the loca
 | Frame Ratio | `npm i @brajesh31-dev/grit-frame-ratio` |
 | Level Threshold | `npm i @brajesh31-dev/grit-level-threshold` |
 | Zoom Proof | `npm i @brajesh31-dev/grit-zoom-proof` |
+| Checklist Chain | `npm i @brajesh31-dev/grit-checklist-chain` |
+| Line Decoration | `npm i @brajesh31-dev/grit-line-decoration` |
+| Ping Channels | `npm i @brajesh31-dev/grit-ping-channels` |
 | Entire library | `npm i @brajesh31-dev/grit-type-controls` |
  
 GitHub Packages uses `@brajesh31-dev:registry=https://npm.pkg.github.com`. Authenticate using your own approved GitHub package access where needed. These commands are not claims of publication until release verification completes.
