@@ -57,6 +57,9 @@ No dependencies. Download individual JS modules from the gallery or use the loca
 | Fade Opacity | `npm i @brajesh31-dev/grit-fade-opacity` |
 | Twist Angle | `npm i @brajesh31-dev/grit-twist-angle` |
 | Trim Inset | `npm i @brajesh31-dev/grit-trim-inset` |
+| Ship Export | `npm i @brajesh31-dev/grit-ship-export` |
+| Rew History | `npm i @brajesh31-dev/grit-rew-history` |
+| More Text | `npm i @brajesh31-dev/grit-more-text` |
 | Entire library | `npm i @brajesh31-dev/grit-type-controls` |
  
 GitHub Packages uses `@brajesh31-dev:registry=https://npm.pkg.github.com`. Authenticate using your own approved GitHub package access where needed. These commands are not claims of publication until release verification completes.
