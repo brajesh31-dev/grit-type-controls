@@ -71,5 +71,8 @@ export const ITEMS=[
  {"slug":"grit-hush-snooze","title":"Hush Snooze","category":"Messages","description":"Actual local sample notice deferral with monotonic deadline and immediate restore.","art":"hush-ink.webp","tag":"grit-hush-snooze"},
  {"slug":"grit-row-select","title":"Row Select","category":"Switches","description":"Actual native table row selection and mixed parent state; selected IDs and copy quantity match.","art":"row-ink.webp","tag":"grit-row-select"},
  {"slug":"grit-chord-shortcut","title":"Chord Shortcut","category":"Fields","description":"Explicitly focused one-chord selection with clear/cancel; no global key capture or command execution.","art":"chord-ink.webp","tag":"grit-chord-shortcut"},
- {"slug":"grit-pin-record","title":"Pin Record","category":"Actions","description":"Actual pinned records move to the top in stable order, unpin restores the original order.","art":"pin-ink.webp","tag":"grit-pin-record"}
+ {"slug":"grit-pin-record","title":"Pin Record","category":"Actions","description":"Actual pinned records move to the top in stable order, unpin restores the original order.","art":"pin-ink.webp","tag":"grit-pin-record"},
+ {"slug":"grit-find-replace","title":"Find Replace","category":"Fields","description":"Real local literal find/replace with safe text highlights and true undo.","art":"find-ink.webp","tag":"grit-find-replace"},
+ {"slug":"grit-pack-density","title":"Pack Density","category":"Switches","description":"Actual compact, comfortable and cozy row density control with matching ink compression.","art":"pack-ink.webp","tag":"grit-pack-density"},
+ {"slug":"grit-do-command","title":"Do Command","category":"Actions","description":"Keyboard-accessible command menu actually transforms local sample text and supports reset.","art":"do-ink.webp","tag":"grit-do-command"}
 ];
