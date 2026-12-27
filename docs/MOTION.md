@@ -210,5 +210,14 @@ The ink sift moves across the actual result rack in opposing directions for narr
 ### 66 Keep Preference
 The KEEP stamp marks only a truly saved matching preference. Forget retracts the actual locally stored preference and returns to the default. Storage errors do not claim success.
 
+### 67 Span Timeline
+The span word stretches and contracts directly between the real logical interval endpoints while actual timeline records are filtered inclusively. Handles cannot cross.
+
+### 68 Meas Units
+The ruler impression compresses and advances whenever the actual numeric value or unit changes. The canonical measurement stays unchanged through repeated unit switches; invalid or empty input clears the value.
+
+### 69 Hush Snooze
+The HUSH print covers the actual deferred notice and retracts on Restore or expiry. The deadline uses monotonic elapsed time, not a simulated count or real notification service.
+
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
