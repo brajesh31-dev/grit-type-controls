@@ -54,6 +54,9 @@ No dependencies. Download individual JS modules from the gallery or use the loca
 | Lift Leading | `npm i @brajesh31-dev/grit-lift-leading` |
 | Space Tracking | `npm i @brajesh31-dev/grit-space-tracking` |
 | Swap Direction | `npm i @brajesh31-dev/grit-swap-direction` |
+| Fade Opacity | `npm i @brajesh31-dev/grit-fade-opacity` |
+| Twist Angle | `npm i @brajesh31-dev/grit-twist-angle` |
+| Trim Inset | `npm i @brajesh31-dev/grit-trim-inset` |
 | Entire library | `npm i @brajesh31-dev/grit-type-controls` |
  
 GitHub Packages uses `@brajesh31-dev:registry=https://npm.pkg.github.com`. Authenticate using your own approved GitHub package access where needed. These commands are not claims of publication until release verification completes.
