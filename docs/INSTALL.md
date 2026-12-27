@@ -93,6 +93,9 @@ No dependencies. Download individual JS modules from the gallery or use the loca
 | Mix Ink | `npm i @brajesh31-dev/grit-mix-ink` |
 | Blend Stop | `npm i @brajesh31-dev/grit-blend-stop` |
 | Edge Stroke | `npm i @brajesh31-dev/grit-edge-stroke` |
+| Date Range | `npm i @brajesh31-dev/grit-date-range` |
+| Scroll Proof | `npm i @brajesh31-dev/grit-scroll-proof` |
+| Pose Scrub | `npm i @brajesh31-dev/grit-pose-scrub` |
 | Entire library | `npm i @brajesh31-dev/grit-type-controls` |
  
 GitHub Packages uses `@brajesh31-dev:registry=https://npm.pkg.github.com`. Authenticate using your own approved GitHub package access where needed. These commands are not claims of publication until release verification completes.
