@@ -246,5 +246,14 @@ The binder word spans the actual two selected finishes, tightens when a distinct
 ### 78 Slide Position
 The ink object itself slides across the registration field in real coordinates and follows the direct pointer without interpolation. Reversal and cancel restore position without clipping.
 
+### 79 Frame Ratio
+The physical frame changes actual width and height, and the original glyph compresses or expands with the selected ratio; both directions share the same preview.
+
+### 80 Level Threshold
+The ink LEVEL is the real moving threshold line; bars are highlighted by their actual measurement. Lowering threshold restores the same previously excluded records.
+
+### 81 Zoom Proof
+The lettering itself scales around its optical registration pivot; the viewport clips only as a meaningful zoom. Reset returns exact 100% and reverse uses the same continuous transform.
+
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
