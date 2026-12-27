@@ -36,10 +36,13 @@ All modules register a unique custom element. Use the standalone file directly w
 | `grit-echo-email` | `value`, `valid`, required/disabled, soundEnabled | input, change |
 | `grit-date-stamp` | `value` ISO date, soundEnabled, form reset | input, change |
 | `grit-knot-tags` | `value` unique string array, soundEnabled, form reset | change |
-
 | `grit-clamp-pick` | `value` array of up to two choices, soundEnabled | change |
 | `grit-shuff-order` | `value` permutation, soundEnabled, native form reset | change |
 | `grit-step-proof` | `value` current step, `completed` boolean array, soundEnabled | change |
+
+| `grit-crack-accordion` | `value` stock/press/dry/empty, soundEnabled | change |
+| `grit-peek-tooltip` | `value` current visibility, soundEnabled | visibility |
+| `grit-popover-seal` | `value` draft/color/final, `open`, soundEnabled | visibility, change |
 
 Tunk Keypad is a masked local input, not authentication. The demo redacts the form value and prevents native form submission; it never stores, logs or sends PIN contents. A developer embedding the control may read the actual local form value, just as with a password input.
  
