@@ -63,7 +63,10 @@
     "./grit-swap-direction": "./controls/grit-swap-direction.js",
     "./grit-fade-opacity": "./controls/grit-fade-opacity.js",
     "./grit-twist-angle": "./controls/grit-twist-angle.js",
-    "./grit-trim-inset": "./controls/grit-trim-inset.js"
+    "./grit-trim-inset": "./controls/grit-trim-inset.js",
+    "./grit-ship-export": "./controls/grit-ship-export.js",
+    "./grit-rew-history": "./controls/grit-rew-history.js",
+    "./grit-more-text": "./controls/grit-more-text.js"
   },
   "files": [
     "controls",
