@@ -93,7 +93,10 @@
     "./grit-zoom-proof": "./controls/grit-zoom-proof.js",
     "./grit-checklist-chain": "./controls/grit-checklist-chain.js",
     "./grit-line-decoration": "./controls/grit-line-decoration.js",
-    "./grit-ping-channels": "./controls/grit-ping-channels.js"
+    "./grit-ping-channels": "./controls/grit-ping-channels.js",
+    "./grit-margin-proof": "./controls/grit-margin-proof.js",
+    "./grit-snap-guides": "./controls/grit-snap-guides.js",
+    "./grit-grid-columns": "./controls/grit-grid-columns.js"
   },
   "files": [
     "controls",
