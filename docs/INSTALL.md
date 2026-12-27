@@ -87,6 +87,9 @@ No dependencies. Download individual JS modules from the gallery or use the loca
 | Checklist Chain | `npm i @brajesh31-dev/grit-checklist-chain` |
 | Line Decoration | `npm i @brajesh31-dev/grit-line-decoration` |
 | Ping Channels | `npm i @brajesh31-dev/grit-ping-channels` |
+| Margin Proof | `npm i @brajesh31-dev/grit-margin-proof` |
+| Snap Guides | `npm i @brajesh31-dev/grit-snap-guides` |
+| Grid Columns | `npm i @brajesh31-dev/grit-grid-columns` |
 | Entire library | `npm i @brajesh31-dev/grit-type-controls` |
  
 GitHub Packages uses `@brajesh31-dev:registry=https://npm.pkg.github.com`. Authenticate using your own approved GitHub package access where needed. These commands are not claims of publication until release verification completes.
