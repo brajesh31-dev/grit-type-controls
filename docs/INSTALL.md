@@ -27,6 +27,9 @@ No dependencies. Download individual JS modules from the gallery or use the loca
 | Tick Countdown | `npm i @brajesh31-dev/grit-tick-countdown` |
 | Tunk Keypad | `npm i @brajesh31-dev/grit-tunk-keypad` |
 | Ring Bell | `npm i @brajesh31-dev/grit-ring-bell` |
+| Clip Copy | `npm i @brajesh31-dev/grit-clip-copy` |
+| Peel Password | `npm i @brajesh31-dev/grit-peel-password` |
+| Scan Search | `npm i @brajesh31-dev/grit-scan-search` |
 | Entire library | `npm i @brajesh31-dev/grit-type-controls` |
  
 GitHub Packages uses `@brajesh31-dev:registry=https://npm.pkg.github.com`. Authenticate using your own approved GitHub package access where needed. These commands are not claims of publication until release verification completes.
