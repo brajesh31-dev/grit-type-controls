@@ -2,7 +2,7 @@
 
 > Ink that moves, and means it.
 
-An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains 66 of a planned 99 distinct controls.
+An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains 69 of a planned 99 distinct controls.
 
 [Live gallery](https://brajesh31-dev.github.io/grit-type-controls/) · [Installation](docs/INSTALL.md) · [Motion handbook](docs/MOTION.md) · [Accessibility](docs/ACCESSIBILITY.md) · [API](docs/API.md)
 
@@ -78,6 +78,9 @@ An independent letterpress-inspired control library. Every control does real bro
 | Zone Clock | Actual projection of one UTC instant into selected IANA time zone, including calendar rollover. | `@brajesh31-dev/grit-zone-clock` |
 | Sift Priority | Real local priority filter with matching counts and exact caller-provided records. | `@brajesh31-dev/grit-sift-priority` |
 | Keep Preference | Real localStorage preference saved, restored and forgotten explicitly with honest storage status. | `@brajesh31-dev/grit-keep-preference` |
+| Span Timeline | Real inclusive interval filter with constrained native range handles and actual records. | `@brajesh31-dev/grit-span-timeline` |
+| Meas Units | Actual mm/cm/in conversion preserves a canonical millimetre measurement. | `@brajesh31-dev/grit-meas-units` |
+| Hush Snooze | Actual local sample notice deferral with monotonic deadline and immediate restore. | `@brajesh31-dev/grit-hush-snooze` |
 
 ## Use without an installation
 
