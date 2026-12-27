@@ -18,3 +18,5 @@ Additional independently generated print words: TICK, LOOP, TYPE.
 Additional independently generated print words: INK, BOLD, ALIGN.
 
 Additional independently generated print words: LIFT, SPACE, SWAP.
+
+Additional independently generated print words: FADE, TWIST, TRIM.
