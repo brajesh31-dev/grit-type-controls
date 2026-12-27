@@ -32,3 +32,5 @@ Additional independently generated print words: ZONE, SIFT, KEEP.
 Additional independently generated print words: SPAN, MEAS, HUSH.
 
 Additional independently generated print words: ROW, CHORD, PIN.
+
+Additional independently generated print words: FIND, PACK, DO.
