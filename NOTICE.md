@@ -12,3 +12,5 @@ Additional independently generated print words: CLAMP, SHUFF, STEP.
 Additional independently generated print words: CRACK, PEEK, POP.
 
 Additional independently generated print words: TRACE, TURN, MARK.
+
+Additional independently generated print words: TICK, LOOP, TYPE.
