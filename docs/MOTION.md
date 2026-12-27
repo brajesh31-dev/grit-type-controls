@@ -156,5 +156,14 @@ The glyph and the real sample text scale directly with the range; expansion and 
 ### 48 Align Type
 The actual text-align changes, while the letterpress heading travels from its prior measured position. Reverse navigates the same line, with cancellation on rapid switching.
 
+### 49 Lift Leading
+The actual text line spacing expands vertically, and the ink lift expands with it. Reversed native movement compresses the same print, not another animation.
+
+### 50 Space Tracking
+Individual slices of the single relief bitmap separate or compress with real tracking. The actual sample applies identical CSS letter spacing, and the range is fully reversible.
+
+### 51 Swap Direction
+Switching direction sets native dir and logical text alignment. Measured print position travels across the real line and reverses, preserving bidi isolation for the multilingual text.
+
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
