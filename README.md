@@ -2,7 +2,7 @@
 
 > Ink that moves, and means it.
 
-An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains 90 of a planned 99 distinct controls.
+An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains 93 of a planned 99 distinct controls.
 
 [Live gallery](https://brajesh31-dev.github.io/grit-type-controls/) · [Installation](docs/INSTALL.md) · [Motion handbook](docs/MOTION.md) · [Accessibility](docs/ACCESSIBILITY.md) · [API](docs/API.md)
 
@@ -102,6 +102,9 @@ An independent letterpress-inspired control library. Every control does real bro
 | Mix Ink | Exact RGB channel interpolation and a true recolored original lettering mask. | `@brajesh31-dev/grit-mix-ink` |
 | Blend Stop | Real live gradient with a movable midpoint and a printed mask sharing the gradient. | `@brajesh31-dev/grit-blend-stop` |
 | Edge Stroke | Actual vector outline stroke thickness with a reactive original ink specimen. | `@brajesh31-dev/grit-edge-stroke` |
+| Date Range | Two native date inputs with atomic order constraints and exact inclusive civil-day calculation. | `@brajesh31-dev/grit-date-range` |
+| Scroll Proof | Actual scroll position controlled by native scrolling, range and explicit Top/Bottom. | `@brajesh31-dev/grit-scroll-proof` |
+| Pose Scrub | Six real indexed artwork poses, manual scrub with optional explicit local playback. | `@brajesh31-dev/grit-pose-scrub` |
 
 ## Use without an installation
 
