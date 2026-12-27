@@ -72,6 +72,9 @@ No dependencies. Download individual JS modules from the gallery or use the loca
 | Span Timeline | `npm i @brajesh31-dev/grit-span-timeline` |
 | Meas Units | `npm i @brajesh31-dev/grit-meas-units` |
 | Hush Snooze | `npm i @brajesh31-dev/grit-hush-snooze` |
+| Row Select | `npm i @brajesh31-dev/grit-row-select` |
+| Chord Shortcut | `npm i @brajesh31-dev/grit-chord-shortcut` |
+| Pin Record | `npm i @brajesh31-dev/grit-pin-record` |
 | Entire library | `npm i @brajesh31-dev/grit-type-controls` |
  
 GitHub Packages uses `@brajesh31-dev:registry=https://npm.pkg.github.com`. Authenticate using your own approved GitHub package access where needed. These commands are not claims of publication until release verification completes.
