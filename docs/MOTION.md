@@ -291,5 +291,14 @@ The lettering itself acts as the visual scroll thumb and follows the true viewpo
 ### 93 Pose Scrub
 The same original art performs six anticipation, strike and settle poses. Selecting a frame pauses and presents its exact transform, playback is explicit with a slower reduced-motion interval.
 
+### 94 Slug Field
+The SLUG lettering passes through the die with a clipped entry, slight overshoot and settle as the actual normalized value changes.
+
+### 95 Log Scale
+The type grows and rises with the logarithmic exponent; returning to the first decade restores the original scale.
+
+### 96 Divide Pane
+The lettered divider is the moving separator, bends in the direction of travel, and settles upright at the exact split.
+
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
