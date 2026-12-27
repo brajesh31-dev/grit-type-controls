@@ -33,6 +33,9 @@ No dependencies. Download individual JS modules from the gallery or use the loca
 | Whack Radio | `npm i @brajesh31-dev/grit-whack-radio` |
 | Fold Group | `npm i @brajesh31-dev/grit-fold-group` |
 | Flip Theme | `npm i @brajesh31-dev/grit-flip-theme` |
+| Echo Email | `npm i @brajesh31-dev/grit-echo-email` |
+| Date Stamp | `npm i @brajesh31-dev/grit-date-stamp` |
+| Knot Tags | `npm i @brajesh31-dev/grit-knot-tags` |
 | Entire library | `npm i @brajesh31-dev/grit-type-controls` |
  
 GitHub Packages uses `@brajesh31-dev:registry=https://npm.pkg.github.com`. Authenticate using your own approved GitHub package access where needed. These commands are not claims of publication until release verification completes.
