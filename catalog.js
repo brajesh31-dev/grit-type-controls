@@ -47,5 +47,8 @@ export const ITEMS=[
  {"slug":"grit-type-number","title":"Type Number","category":"Fields","description":"Actual locale number formatting without changing the canonical numeric amount.","art":"type-ink.webp","tag":"grit-type-number"},
  {"slug":"grit-ink-contrast","title":"Ink Contrast","category":"Fields","description":"Native foreground/background color choices, actual contrast ratio and recolored original ink glyph.","art":"ink-contrast-ink.webp","tag":"grit-ink-contrast"},
  {"slug":"grit-bold-scale","title":"Bold Scale","category":"Ranges","description":"Real responsive font-size adjustment and the letterpress sample grows and shrinks with it.","art":"bold-ink.webp","tag":"grit-bold-scale"},
- {"slug":"grit-align-type","title":"Align Type","category":"Switches","description":"Native alignment choice moves the actual text and an ink masthead across the page.","art":"align-ink.webp","tag":"grit-align-type"}
+ {"slug":"grit-align-type","title":"Align Type","category":"Switches","description":"Native alignment choice moves the actual text and an ink masthead across the page.","art":"align-ink.webp","tag":"grit-align-type"},
+ {"slug":"grit-lift-leading","title":"Lift Leading","category":"Ranges","description":"True line-height changes from a vertical range and the original lift lettering moves with the measured line gap.","art":"lift-ink.webp","tag":"grit-lift-leading"},
+ {"slug":"grit-space-tracking","title":"Space Tracking","category":"Ranges","description":"Actual CSS letter spacing plus five individually spaced slices of the original print word.","art":"space-ink.webp","tag":"grit-space-tracking"},
+ {"slug":"grit-swap-direction","title":"Swap Direction","category":"Switches","description":"Actual bidirectional native logical direction; the printed word moves between real leading edges.","art":"swap-direction-ink.webp","tag":"grit-swap-direction"}
 ];
