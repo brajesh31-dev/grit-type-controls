@@ -51,7 +51,10 @@
     "./grit-popover-seal": "./controls/grit-popover-seal.js",
     "./grit-trace-path": "./controls/grit-trace-path.js",
     "./grit-turn-pages": "./controls/grit-turn-pages.js",
-    "./grit-mark-calendar": "./controls/grit-mark-calendar.js"
+    "./grit-mark-calendar": "./controls/grit-mark-calendar.js",
+    "./grit-clock-time": "./controls/grit-clock-time.js",
+    "./grit-loop-weekdays": "./controls/grit-loop-weekdays.js",
+    "./grit-type-number": "./controls/grit-type-number.js"
   },
   "files": [
     "controls",
