@@ -2,7 +2,7 @@
 
 > Ink that moves, and means it.
 
-An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains 72 of a planned 99 distinct controls.
+An independent letterpress-inspired control library. Every control does real browser work and stands alone as one JavaScript module. The current gallery contains 75 of a planned 99 distinct controls.
 
 [Live gallery](https://brajesh31-dev.github.io/grit-type-controls/) · [Installation](docs/INSTALL.md) · [Motion handbook](docs/MOTION.md) · [Accessibility](docs/ACCESSIBILITY.md) · [API](docs/API.md)
 
@@ -84,6 +84,9 @@ An independent letterpress-inspired control library. Every control does real bro
 | Row Select | Actual native table row selection and mixed parent state; selected IDs and copy quantity match. | `@brajesh31-dev/grit-row-select` |
 | Chord Shortcut | Explicitly focused one-chord selection with clear/cancel; no global key capture or command execution. | `@brajesh31-dev/grit-chord-shortcut` |
 | Pin Record | Actual pinned records move to the top in stable order, unpin restores the original order. | `@brajesh31-dev/grit-pin-record` |
+| Find Replace | Real local literal find/replace with safe text highlights and true undo. | `@brajesh31-dev/grit-find-replace` |
+| Pack Density | Actual compact, comfortable and cozy row density control with matching ink compression. | `@brajesh31-dev/grit-pack-density` |
+| Do Command | Keyboard-accessible command menu actually transforms local sample text and supports reset. | `@brajesh31-dev/grit-do-command` |
 
 ## Use without an installation
 
