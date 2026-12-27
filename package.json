@@ -66,7 +66,10 @@
     "./grit-trim-inset": "./controls/grit-trim-inset.js",
     "./grit-ship-export": "./controls/grit-ship-export.js",
     "./grit-rew-history": "./controls/grit-rew-history.js",
-    "./grit-more-text": "./controls/grit-more-text.js"
+    "./grit-more-text": "./controls/grit-more-text.js",
+    "./grit-tally-budget": "./controls/grit-tally-budget.js",
+    "./grit-split-allocation": "./controls/grit-split-allocation.js",
+    "./grit-seal-review": "./controls/grit-seal-review.js"
   },
   "files": [
     "controls",
