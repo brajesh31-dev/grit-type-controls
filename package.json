@@ -30,7 +30,10 @@
     "./grit-murmur-mic": "./controls/grit-murmur-mic.js",
     "./grit-whoosh-send": "./controls/grit-whoosh-send.js",
     "./grit-krak-delete": "./controls/grit-krak-delete.js",
-    "./grit-thump-files": "./controls/grit-thump-files.js"
+    "./grit-thump-files": "./controls/grit-thump-files.js",
+    "./grit-tick-countdown": "./controls/grit-tick-countdown.js",
+    "./grit-tunk-keypad": "./controls/grit-tunk-keypad.js",
+    "./grit-ring-bell": "./controls/grit-ring-bell.js"
   },
   "files": [
     "controls",
