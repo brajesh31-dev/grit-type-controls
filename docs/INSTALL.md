@@ -99,6 +99,9 @@ No dependencies. Download individual JS modules from the gallery or use the loca
 | Slug Field | `npm i @brajesh31-dev/grit-slug-field` |
 | Log Scale | `npm i @brajesh31-dev/grit-log-scale` |
 | Divide Pane | `npm i @brajesh31-dev/grit-divide-pane` |
+| Open Dialog | `npm i @brajesh31-dev/grit-open-dialog` |
+| Query Builder | `npm i @brajesh31-dev/grit-query-builder` |
+| Final Proof | `npm i @brajesh31-dev/grit-final-proof` |
 | Entire library | `npm i @brajesh31-dev/grit-type-controls` |
  
 GitHub Packages uses `@brajesh31-dev:registry=https://npm.pkg.github.com`. Authenticate using your own approved GitHub package access where needed. These commands are not claims of publication until release verification completes.
