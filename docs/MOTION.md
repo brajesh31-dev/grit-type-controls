@@ -174,5 +174,14 @@ The original word rotates around its registration pivot as the pointer rotates, 
 ### 54 Trim Inset
 The cut guides converge on the actual clip-path, while a low-opacity original marks the discarded area. Reverse expands the same crop. Retained rectangle area is calculated, not estimated visually.
 
+### 55 Ship Export
+The dispatch print moves only after a Blob download has been requested. The preview is the exact serialized content, CSV quotes properly and guards spreadsheet formulas; no remote action or claim of a completed download.
+
+### 56 Rew History
+The ink tape reels in opposite directions for actual undo and redo. Apply advances history, and a new edit after undo removes the forward branch.
+
+### 57 More Text
+The lettered button expands as hidden text is revealed and folds back on collapse, while assistive semantics track the actual state. Short content needs no control.
+
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
