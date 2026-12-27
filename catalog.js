@@ -92,5 +92,8 @@ export const ITEMS=[
  {"slug":"grit-edge-stroke","title":"Edge Stroke","category":"Ranges","description":"Actual vector outline stroke thickness with a reactive original ink specimen.","art":"edge-ink.webp","tag":"grit-edge-stroke"},
  {"slug":"grit-date-range","title":"Date Range","category":"Fields","description":"Two native date inputs with atomic order constraints and exact inclusive civil-day calculation.","art":"date-range-ink.webp","tag":"grit-date-range"},
  {"slug":"grit-scroll-proof","title":"Scroll Proof","category":"Navigation","description":"Actual scroll position controlled by native scrolling, range and explicit Top/Bottom.","art":"scroll-ink.webp","tag":"grit-scroll-proof"},
- {"slug":"grit-pose-scrub","title":"Pose Scrub","category":"Navigation","description":"Six real indexed artwork poses, manual scrub with optional explicit local playback.","art":"pose-ink.webp","tag":"grit-pose-scrub"}
+ {"slug":"grit-pose-scrub","title":"Pose Scrub","category":"Navigation","description":"Six real indexed artwork poses, manual scrub with optional explicit local playback.","art":"pose-ink.webp","tag":"grit-pose-scrub"},
+ {"slug":"grit-slug-field","title":"Slug Field","category":"Fields","description":"Local URL path generated from an editable title, with explicit manual override and restoration.","art":"slug-ink.webp","tag":"grit-slug-field"},
+ {"slug":"grit-log-scale","title":"Log Scale","category":"Ranges","description":"An actual base-ten logarithmic range with equal travel for each decade.","art":"log-ink.webp","tag":"grit-log-scale"},
+ {"slug":"grit-divide-pane","title":"Divide Pane","category":"Ranges","description":"A draggable and keyboard-adjustable divider that changes the real dimensions of both panes.","art":"divide-ink.webp","tag":"grit-divide-pane"}
 ];
