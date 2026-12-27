@@ -95,5 +95,8 @@ export const ITEMS=[
  {"slug":"grit-pose-scrub","title":"Pose Scrub","category":"Navigation","description":"Six real indexed artwork poses, manual scrub with optional explicit local playback.","art":"pose-ink.webp","tag":"grit-pose-scrub"},
  {"slug":"grit-slug-field","title":"Slug Field","category":"Fields","description":"Local URL path generated from an editable title, with explicit manual override and restoration.","art":"slug-ink.webp","tag":"grit-slug-field"},
  {"slug":"grit-log-scale","title":"Log Scale","category":"Ranges","description":"An actual base-ten logarithmic range with equal travel for each decade.","art":"log-ink.webp","tag":"grit-log-scale"},
- {"slug":"grit-divide-pane","title":"Divide Pane","category":"Ranges","description":"A draggable and keyboard-adjustable divider that changes the real dimensions of both panes.","art":"divide-ink.webp","tag":"grit-divide-pane"}
+ {"slug":"grit-divide-pane","title":"Divide Pane","category":"Ranges","description":"A draggable and keyboard-adjustable divider that changes the real dimensions of both panes.","art":"divide-ink.webp","tag":"grit-divide-pane"},
+ {"slug":"grit-open-dialog","title":"Open Dialog","category":"Actions","description":"A native local modal with focus restoration, explicit confirmation and reversible approval.","art":"open-ink.webp","tag":"grit-open-dialog"},
+ {"slug":"grit-query-builder","title":"Query Builder","category":"Fields","description":"A local query string using actual native percent encoding, with no navigation or request.","art":"query-ink.webp","tag":"grit-query-builder"},
+ {"slug":"grit-final-proof","title":"Final Proof","category":"Actions","description":"A validated edition draft, explicit review and exact immutable approval snapshot with Undo.","art":"proof-final-ink.webp","tag":"grit-final-proof"}
 ];
