@@ -87,7 +87,10 @@
     "./grit-do-command": "./controls/grit-do-command.js",
     "./grit-branch-tree": "./controls/grit-branch-tree.js",
     "./grit-bind-pair": "./controls/grit-bind-pair.js",
-    "./grit-slide-position": "./controls/grit-slide-position.js"
+    "./grit-slide-position": "./controls/grit-slide-position.js",
+    "./grit-frame-ratio": "./controls/grit-frame-ratio.js",
+    "./grit-level-threshold": "./controls/grit-level-threshold.js",
+    "./grit-zoom-proof": "./controls/grit-zoom-proof.js"
   },
   "files": [
     "controls",
