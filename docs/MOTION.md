@@ -201,5 +201,14 @@ The edit imprint lands only on actual local save; discard retracts it. Switching
 ### 63 Count Note
 The print word travels along the real count rail. Each of eight segments reflects actual length, and deleting or clearing reverses the same movement. Programmatic trim avoids trailing high surrogate.
 
+### 64 Zone Clock
+The original zone impression rotates and compresses as the exact date/time updates. UTC source instant remains unchanged on zone selection; Intl resolves offset and daylight saving.
+
+### 65 Sift Priority
+The ink sift moves across the actual result rack in opposing directions for narrower and wider filters, while visible rows appear in actual order. Empty result explicitly indicated.
+
+### 66 Keep Preference
+The KEEP stamp marks only a truly saved matching preference. Forget retracts the actual locally stored preference and returns to the default. Storage errors do not claim success.
+
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
