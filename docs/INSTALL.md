@@ -42,6 +42,9 @@ No dependencies. Download individual JS modules from the gallery or use the loca
 | Crack Accordion | `npm i @brajesh31-dev/grit-crack-accordion` |
 | Peek Tooltip | `npm i @brajesh31-dev/grit-peek-tooltip` |
 | Popover Seal | `npm i @brajesh31-dev/grit-popover-seal` |
+| Trace Path | `npm i @brajesh31-dev/grit-trace-path` |
+| Turn Pages | `npm i @brajesh31-dev/grit-turn-pages` |
+| Mark Calendar | `npm i @brajesh31-dev/grit-mark-calendar` |
 | Entire library | `npm i @brajesh31-dev/grit-type-controls` |
  
 GitHub Packages uses `@brajesh31-dev:registry=https://npm.pkg.github.com`. Authenticate using your own approved GitHub package access where needed. These commands are not claims of publication until release verification completes.
