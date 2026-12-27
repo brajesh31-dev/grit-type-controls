@@ -84,5 +84,14 @@ Four-digit native masked entry and numeric key dies generate actual contact impr
 ### 24 Ring Bell
 The caller controls an actual local unread count. Increasing count rings a typographic resonance at an amplitude dependent on the delta, and Clear retracts the word and empties the badge. Demo buttons explicitly add sample counts.
  
+### 25 Clip Copy
+The copy lever lands a printed impression only after the actual Clipboard API resolves. Denial leaves copied state empty and selects the text for manual copying. The animated stamp cannot claim success by itself.
+
+### 26 Peel Password
+Opening rotates the peel tab and lifts its lettering while changing the native input type. Reverse folds the lettering back and restores the mask; the sample form display redacts contents.
+
+### 27 Scan Search
+The printed scan passes across the actual locally filtered list. Result highlights correspond to exact substrings; a deletion reverses the motion, Clear restores the real list, and no network is used.
+
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
