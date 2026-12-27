@@ -39,7 +39,10 @@
     "./grit-scan-search": "./controls/grit-scan-search.js",
     "./grit-whack-radio": "./controls/grit-whack-radio.js",
     "./grit-fold-group": "./controls/grit-fold-group.js",
-    "./grit-flip-theme": "./controls/grit-flip-theme.js"
+    "./grit-flip-theme": "./controls/grit-flip-theme.js",
+    "./grit-echo-email": "./controls/grit-echo-email.js",
+    "./grit-date-stamp": "./controls/grit-date-stamp.js",
+    "./grit-knot-tags": "./controls/grit-knot-tags.js"
   },
   "files": [
     "controls",
