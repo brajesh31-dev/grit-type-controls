@@ -90,6 +90,9 @@ No dependencies. Download individual JS modules from the gallery or use the loca
 | Margin Proof | `npm i @brajesh31-dev/grit-margin-proof` |
 | Snap Guides | `npm i @brajesh31-dev/grit-snap-guides` |
 | Grid Columns | `npm i @brajesh31-dev/grit-grid-columns` |
+| Mix Ink | `npm i @brajesh31-dev/grit-mix-ink` |
+| Blend Stop | `npm i @brajesh31-dev/grit-blend-stop` |
+| Edge Stroke | `npm i @brajesh31-dev/grit-edge-stroke` |
 | Entire library | `npm i @brajesh31-dev/grit-type-controls` |
  
 GitHub Packages uses `@brajesh31-dev:registry=https://npm.pkg.github.com`. Authenticate using your own approved GitHub package access where needed. These commands are not claims of publication until release verification completes.
