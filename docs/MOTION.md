@@ -237,5 +237,14 @@ The row heights expand and contract with real CSS and the printed word follows t
 ### 75 Do Command
 The original action impression punches as a chosen command changes real local text. The menu uses focus and Escape; no external action or application command executes.
 
+### 76 Branch Tree
+The original branch impression extends and retracts as real native details open or close. Leaf selection remains an actual value and hidden leaves are not focusable.
+
+### 77 Bind Pair
+The binder word spans the actual two selected finishes, tightens when a distinct pair exists, and separates on clear. Swap reverses the underlying two values.
+
+### 78 Slide Position
+The ink object itself slides across the registration field in real coordinates and follows the direct pointer without interpolation. Reversal and cancel restore position without clipping.
+
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
