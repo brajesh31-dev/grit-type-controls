@@ -36,6 +36,9 @@ No dependencies. Download individual JS modules from the gallery or use the loca
 | Echo Email | `npm i @brajesh31-dev/grit-echo-email` |
 | Date Stamp | `npm i @brajesh31-dev/grit-date-stamp` |
 | Knot Tags | `npm i @brajesh31-dev/grit-knot-tags` |
+| Clamp Pick | `npm i @brajesh31-dev/grit-clamp-pick` |
+| Shuff Order | `npm i @brajesh31-dev/grit-shuff-order` |
+| Step Proof | `npm i @brajesh31-dev/grit-step-proof` |
 | Entire library | `npm i @brajesh31-dev/grit-type-controls` |
  
 GitHub Packages uses `@brajesh31-dev:registry=https://npm.pkg.github.com`. Authenticate using your own approved GitHub package access where needed. These commands are not claims of publication until release verification completes.
