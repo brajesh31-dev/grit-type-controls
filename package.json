@@ -78,7 +78,10 @@
     "./grit-keep-preference": "./controls/grit-keep-preference.js",
     "./grit-span-timeline": "./controls/grit-span-timeline.js",
     "./grit-meas-units": "./controls/grit-meas-units.js",
-    "./grit-hush-snooze": "./controls/grit-hush-snooze.js"
+    "./grit-hush-snooze": "./controls/grit-hush-snooze.js",
+    "./grit-row-select": "./controls/grit-row-select.js",
+    "./grit-chord-shortcut": "./controls/grit-chord-shortcut.js",
+    "./grit-pin-record": "./controls/grit-pin-record.js"
   },
   "files": [
     "controls",
