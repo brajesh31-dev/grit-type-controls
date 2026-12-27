@@ -30,6 +30,9 @@ No dependencies. Download individual JS modules from the gallery or use the loca
 | Clip Copy | `npm i @brajesh31-dev/grit-clip-copy` |
 | Peel Password | `npm i @brajesh31-dev/grit-peel-password` |
 | Scan Search | `npm i @brajesh31-dev/grit-scan-search` |
+| Whack Radio | `npm i @brajesh31-dev/grit-whack-radio` |
+| Fold Group | `npm i @brajesh31-dev/grit-fold-group` |
+| Flip Theme | `npm i @brajesh31-dev/grit-flip-theme` |
 | Entire library | `npm i @brajesh31-dev/grit-type-controls` |
  
 GitHub Packages uses `@brajesh31-dev:registry=https://npm.pkg.github.com`. Authenticate using your own approved GitHub package access where needed. These commands are not claims of publication until release verification completes.
