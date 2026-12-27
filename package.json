@@ -57,7 +57,10 @@
     "./grit-type-number": "./controls/grit-type-number.js",
     "./grit-ink-contrast": "./controls/grit-ink-contrast.js",
     "./grit-bold-scale": "./controls/grit-bold-scale.js",
-    "./grit-align-type": "./controls/grit-align-type.js"
+    "./grit-align-type": "./controls/grit-align-type.js",
+    "./grit-lift-leading": "./controls/grit-lift-leading.js",
+    "./grit-space-tracking": "./controls/grit-space-tracking.js",
+    "./grit-swap-direction": "./controls/grit-swap-direction.js"
   },
   "files": [
     "controls",
