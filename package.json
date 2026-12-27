@@ -45,7 +45,10 @@
     "./grit-knot-tags": "./controls/grit-knot-tags.js",
     "./grit-clamp-pick": "./controls/grit-clamp-pick.js",
     "./grit-shuff-order": "./controls/grit-shuff-order.js",
-    "./grit-step-proof": "./controls/grit-step-proof.js"
+    "./grit-step-proof": "./controls/grit-step-proof.js",
+    "./grit-crack-accordion": "./controls/grit-crack-accordion.js",
+    "./grit-peek-tooltip": "./controls/grit-peek-tooltip.js",
+    "./grit-popover-seal": "./controls/grit-popover-seal.js"
   },
   "files": [
     "controls",
