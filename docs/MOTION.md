@@ -75,5 +75,14 @@ The local specimen pauses in review before explicit confirmation. The printed sl
 ### 21 Thump Files
 Actual local file objects selected using a native picker or drop drive a byte-weighted ink impact. The caller can access selected File objects; form value contains only name, size, and MIME metadata. No file content is read or transmitted. Atomic max-five admission, individual Remove and Clear.
  
+### 22 Tick Countdown
+A real monotonic deadline advances a printed hand and marks actual elapsed seconds. Pause freezes the remaining duration, Resume uses the remaining time, and Reset rewinds the hand. Completion is driven by the deadline rather than an animation duration.
+ 
+### 23 Tunk Keypad
+Four-digit native masked entry and numeric key dies generate actual contact impressions. Digits remain masked, the preview redacts form content, and no authentication, credential storage, or network is simulated. Complete event exposes length only.
+ 
+### 24 Ring Bell
+The caller controls an actual local unread count. Increasing count rings a typographic resonance at an amplitude dependent on the delta, and Clear retracts the word and empties the badge. Demo buttons explicitly add sample counts.
+ 
 ## Reference review
 The design benchmark was a 24-control kinetic-lettering gallery with native interactions and individually drawn sound-effect words, including elastic range, stateful toggle, keyboard input, progress and messages. All 24 descriptions were reviewed, with representative live interaction tests. This implementation deliberately uses different hand-lettered words, visual treatment, motion path, state behavior, and original source. No reference code, images or audio included.
