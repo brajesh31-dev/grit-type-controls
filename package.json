@@ -99,7 +99,10 @@
     "./grit-grid-columns": "./controls/grit-grid-columns.js",
     "./grit-mix-ink": "./controls/grit-mix-ink.js",
     "./grit-blend-stop": "./controls/grit-blend-stop.js",
-    "./grit-edge-stroke": "./controls/grit-edge-stroke.js"
+    "./grit-edge-stroke": "./controls/grit-edge-stroke.js",
+    "./grit-date-range": "./controls/grit-date-range.js",
+    "./grit-scroll-proof": "./controls/grit-scroll-proof.js",
+    "./grit-pose-scrub": "./controls/grit-pose-scrub.js"
   },
   "files": [
     "controls",
