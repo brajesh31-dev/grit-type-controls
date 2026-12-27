@@ -60,7 +60,10 @@
     "./grit-align-type": "./controls/grit-align-type.js",
     "./grit-lift-leading": "./controls/grit-lift-leading.js",
     "./grit-space-tracking": "./controls/grit-space-tracking.js",
-    "./grit-swap-direction": "./controls/grit-swap-direction.js"
+    "./grit-swap-direction": "./controls/grit-swap-direction.js",
+    "./grit-fade-opacity": "./controls/grit-fade-opacity.js",
+    "./grit-twist-angle": "./controls/grit-twist-angle.js",
+    "./grit-trim-inset": "./controls/grit-trim-inset.js"
   },
   "files": [
     "controls",
