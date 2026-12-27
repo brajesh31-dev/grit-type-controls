@@ -4,3 +4,5 @@ Original hand-lettered sprite sheet generated for this project with the built-in
 Additional independently generated print words: CLIP, PEEL, SCAN.
 
 Additional independently generated print words: WHACK, FOLD, FLIP.
+
+Additional independently generated print words: ECHO, DATE, KNOT.
