@@ -20,3 +20,5 @@ Additional independently generated print words: INK, BOLD, ALIGN.
 Additional independently generated print words: LIFT, SPACE, SWAP.
 
 Additional independently generated print words: FADE, TWIST, TRIM.
+
+Additional independently generated print words: SHIP, REW, MORE.
