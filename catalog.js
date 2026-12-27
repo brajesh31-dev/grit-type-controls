@@ -35,5 +35,8 @@ export const ITEMS=[
  {"slug":"grit-knot-tags","title":"Knot Tags","category":"Fields","description":"Unique bounded tags, remove and Undo with an animated tightening ink knot.","art":"knot-ink.webp","tag":"grit-knot-tags"},
  {"slug":"grit-clamp-pick","title":"Clamp Pick","category":"Switches","description":"A limited native multi-choice picker lets the actual selected values occupy two ink-clamped slots.","art":"clamp-ink.webp","tag":"grit-clamp-pick"},
  {"slug":"grit-shuff-order","title":"Shuff Order","category":"Actions","description":"Reorder actual print steps by drag or focus-preserving arrow controls, with Undo.","art":"shuff-ink.webp","tag":"grit-shuff-order"},
- {"slug":"grit-step-proof","title":"Step Proof","category":"Navigation","description":"A prerequisite-gated real workflow stepper with backward navigation and local confirmation.","art":"step-ink.webp","tag":"grit-step-proof"}
+ {"slug":"grit-step-proof","title":"Step Proof","category":"Navigation","description":"A prerequisite-gated real workflow stepper with backward navigation and local confirmation.","art":"step-ink.webp","tag":"grit-step-proof"},
+ {"slug":"grit-crack-accordion","title":"Crack Accordion","category":"Navigation","description":"Exclusive accordion panels with a moving ink fissure and reverse close.","art":"crack-ink.webp","tag":"grit-crack-accordion"},
+ {"slug":"grit-peek-tooltip","title":"Peek Tooltip","category":"Messages","description":"A paper texture hint peeks out on keyboard focus, hover or tap, dismissible with Escape.","art":"peek-ink.webp","tag":"grit-peek-tooltip"},
+ {"slug":"grit-popover-seal","title":"Popover Seal","category":"Fields","description":"An anchored proof-kind choice with real local value, dismiss, focus return and reverse ink disclosure.","art":"pop-over-ink.webp","tag":"grit-popover-seal"}
 ];
